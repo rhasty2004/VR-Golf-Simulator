@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcf7219bab7fe46a1ad266029b2fee19, type: 3}
+  m_Name: Readme
+  m_EditorClassIdentifier: 
+  icon: {fileID: 2800000, guid: 727a75301c3d24613a3ebcec4a24c2c8, type: 3}
+  title: XR Starter Project
+  sections:
+  - heading: Start Here
+    text: Open XR Starter > Start Here for the first-run lab checklist. Press Play in Assets/_Project/Scenes/SampleScene.unity to open the in-world Demo Hub, then save your own scene before making changes.
+    linkText:
+    url:
+  - heading: Work in _Project
+    text: Put your scenes, scripts, prefabs, art, audio, and UI in Assets/_Project. Leave Assets/Samples, Assets/ThirdParty, and XR settings unchanged unless an assignment says otherwise.
+    linkText:
+    url:
+  - heading: Test before headset builds
+    text: Use the XR Interaction Simulator in Play Mode to verify interactions. When your scene is ready, add it to File > Build Profiles before testing on device.
+    linkText:
+    url:
+  - heading: Package samples
+    text: This template uses XRI 3.5.1. Controller and simulator samples are included; hand-tracking demos are intentionally omitted. Choose XR Starter > Validate Template Setup before using a package sample as reference.
+    linkText:
+    url:
+  loadedLayout: 1
