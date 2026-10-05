@@ -1,8 +1,8 @@
 using UnityEngine;
 
 /// <summary>
-/// Lightweight golf-ball flight and roll model for a Rigidbody-driven ball.
-/// Unity units are metres, kilograms, and seconds.
+/// golf ball flight and roll model for a Rigidbody.
+/// Unity units are meters, kilograms, and seconds.
 /// Attach this to a ball with a SphereCollider and non-kinematic Rigidbody.
 /// </summary>
 [RequireComponent(typeof(Rigidbody))]
@@ -25,9 +25,9 @@ public sealed class GolfBallPhysics : MonoBehaviour
     [SerializeField, Min(0f)] private float stopSpeed = 0.035f;
 
     private const float AirDensity = 1.225f; // kg/m^3 at sea level
-    private Rigidbody body;
-    private bool isGrounded;
-    private Vector3 groundNormal = Vector3.up;
+    private Rigidbody body;  // Rigidbody component of the golf ball
+    private bool isGrounded;  // Whether the ball is touching the ground or not
+    private Vector3 groundNormal = Vector3.up;  // Normal vector of the ground surface
 
     public Rigidbody Body => body;
     public float Radius => radius;
@@ -36,12 +36,13 @@ public sealed class GolfBallPhysics : MonoBehaviour
     private void Awake()
     {
         body = GetComponent<Rigidbody>();
-        body.mass = 0.04593f; // Official maximum golf-ball mass in kg.
+        body.mass = 0.04593f; // Official maximum golf ball mass in kg.
         body.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
         body.interpolation = RigidbodyInterpolation.Interpolate;
         body.maxAngularVelocity = 800f; // Enough headroom for a struck ball's spin.
     }
 
+// physics update loop
     private void FixedUpdate()
     {
         ApplyFlightForces();
@@ -60,6 +61,7 @@ public sealed class GolfBallPhysics : MonoBehaviour
         body.WakeUp();
     }
 
+// forces during flight
     private void ApplyFlightForces()
     {
         Vector3 velocity = body.linearVelocity;
@@ -77,6 +79,8 @@ public sealed class GolfBallPhysics : MonoBehaviour
         body.AddForce(Vector3.ClampMagnitude(magnusAcceleration, maxMagnusAcceleration), ForceMode.Acceleration);
     }
 
+
+// rolling friction when the ball is on the ground
     private void ApplyRollingResistance()
     {
         if (!isGrounded)
@@ -94,6 +98,7 @@ public sealed class GolfBallPhysics : MonoBehaviour
         body.AddForce(-planarVelocity.normalized * rollingResistance, ForceMode.Acceleration);
     }
 
+// collisions on the ground
     private void OnCollisionStay(Collision collision)
     {
         foreach (ContactPoint contact in collision.contacts)
