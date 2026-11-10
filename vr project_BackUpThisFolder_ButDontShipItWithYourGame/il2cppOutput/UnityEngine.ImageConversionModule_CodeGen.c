@@ -24,9 +24,9 @@ static const int32_t s_InvokerIndices[5] =
 {
 	13799,
 	10380,
-	16670,
-	17778,
-	16718,
+	16672,
+	17780,
+	16720,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_ImageConversionModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_ImageConversionModule_CodeGenModule = 

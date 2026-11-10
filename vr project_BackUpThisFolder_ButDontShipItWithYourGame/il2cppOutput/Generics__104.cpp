@@ -13397,7 +13397,7 @@ IL_0011:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92540
+// Method Definition Index: 92548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m9D1B9683DE2E96C1C8EF9E3995B9AAA67EFFC7E1_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13440,7 +13440,7 @@ IL_002a:
 		return L_9;
 	}
 }
-// Method Definition Index: 92541
+// Method Definition Index: 92549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m4DC6696F8A7CE32A0D80A592B9DA52BB058ECB6D_gshared (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___0_onSpawn, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13455,7 +13455,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Sp
 		return L_2;
 	}
 }
-// Method Definition Index: 92542
+// Method Definition Index: 92550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanClassPool_1_TrySpawn_m8AB96C3888C76223F5212A4CDE0A0AF2362E6F84_gshared (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___0_onSpawn, Il2CppSharedGenericObject** ___1_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13503,7 +13503,7 @@ IL_003d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92543
+// Method Definition Index: 92551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m24043060B039E0EFAC72D253C2F86C980B35A97D_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13518,7 +13518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Sp
 		return L_2;
 	}
 }
-// Method Definition Index: 92544
+// Method Definition Index: 92552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanClassPool_1_TrySpawn_m506CEF2919901B67856A3CC7C70CE0A09BA59EE5_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, Il2CppSharedGenericObject** ___1_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13559,7 +13559,7 @@ IL_002e:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92545
+// Method Definition Index: 92553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m70C843FF52DEAADF20A3451C7CCFC1B8A8FD9F48_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___1_onSpawn, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13575,7 +13575,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Sp
 		return L_3;
 	}
 }
-// Method Definition Index: 92546
+// Method Definition Index: 92554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanClassPool_1_TrySpawn_m2EA4C77055BF2D0B259EFEC8EB95998B8C3FCA2C_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___1_onSpawn, Il2CppSharedGenericObject** ___2_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13621,7 +13621,7 @@ IL_003a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92547
+// Method Definition Index: 92555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanClassPool_1_Despawn_mE501997DDFAE486F7C5F2BB0B268C2DA2846B34A_gshared (Il2CppSharedGenericObject* ___0_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13645,7 +13645,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 92548
+// Method Definition Index: 92556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanClassPool_1_Despawn_mB1555426D3A15728CAEB3C0329B96EE08A6BF1E6_gshared (Il2CppSharedGenericObject* ___0_instance, Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___1_onDespawn, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13673,7 +13673,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 92549
+// Method Definition Index: 92557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanClassPool_1__cctor_m95D7CEDE5EFEAADA17FEA55DDE7D4D316EA1038C_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

@@ -59,6 +59,14 @@ extern void GolfBallPhysics_ApplyFlightForces_mFC14CC045AE1C53E5EB426D2D8DA9F2A3
 extern void GolfBallPhysics_ApplyRollingResistance_mB96FC745C0B72480F31D20D05EC2E200CF2565CD (void);
 extern void GolfBallPhysics_OnCollisionStay_mE374607366F9DF319CFEB513813C3C501B131767 (void);
 extern void GolfBallPhysics__ctor_m52DED9DED717A6E9FD0715C87E2376AF1AC34074 (void);
+extern void PuttingGreenBuilder_OnEnable_m103DAF113D55A496E12FF3C020E974F13B68FA9D (void);
+extern void PuttingGreenBuilder_Rebuild_mED83C899E070DAEA57F2C998F2446DFD6F10BD01 (void);
+extern void PuttingGreenBuilder_MakeMaterial_m8F42CB021C6789107D16F2C0668CDA1562B06448 (void);
+extern void PuttingGreenBuilder_MakeCube_m5DCAA2497860B96A54B1868586A536533047860D (void);
+extern void PuttingGreenBuilder_MakeCylinder_mDA49B85635E99DA30B4FDF44C48781DD16DC17C2 (void);
+extern void PuttingGreenBuilder__ctor_mAE7B13832B33B37E0B264C0BE86A719D3072DF98 (void);
+extern void RangeLaunchDemo_Update_m1EE62095815B0ECF6AE75B08E5593EE74C9132CA (void);
+extern void RangeLaunchDemo__ctor_m8EAA7932FFBFBA1F2FAB73F8121EAEB25BB5037B (void);
 extern void SpatialDebug_get_Enabled_m058EFA679F4A978033FA355ACD5FE6B683B70A2D (void);
 extern void SpatialDebug_set_Enabled_mFB07E6C15121982AD22CE1154982628247639447 (void);
 extern void SpatialDebug_Line_m39466F4097FA9BE48AF25E723AFB70BEDFFB4DE2 (void);
@@ -154,7 +162,7 @@ extern void XROptimizationManager_SetRenderScale_mF24552FF18593EBFD422C6E9B68114
 extern void XROptimizationManager_SetTargetRefreshRate_mAB3488B178EE32687A9419B22BA20DDCBA5D163D (void);
 extern void XROptimizationManager_SetGazeTracking_mE0CA88EEEB6F4598420CFF2DB92E5F69B0E90E10 (void);
 extern void XROptimizationManager__ctor_mDF99666A6BD6E245E9886629DB48B26D2F4514BD (void);
-static Il2CppMethodPointer s_methodPointers[147] = 
+static Il2CppMethodPointer s_methodPointers[155] = 
 {
 	Outline_get_OutlineMode_m407E90C88C66DA2B6155740D4FB9142C355A491B,
 	Outline_set_OutlineMode_m82C5D0413E7460037A2A2BF8FB60B84C9AC17C06,
@@ -208,6 +216,14 @@ static Il2CppMethodPointer s_methodPointers[147] =
 	GolfBallPhysics_ApplyRollingResistance_mB96FC745C0B72480F31D20D05EC2E200CF2565CD,
 	GolfBallPhysics_OnCollisionStay_mE374607366F9DF319CFEB513813C3C501B131767,
 	GolfBallPhysics__ctor_m52DED9DED717A6E9FD0715C87E2376AF1AC34074,
+	PuttingGreenBuilder_OnEnable_m103DAF113D55A496E12FF3C020E974F13B68FA9D,
+	PuttingGreenBuilder_Rebuild_mED83C899E070DAEA57F2C998F2446DFD6F10BD01,
+	PuttingGreenBuilder_MakeMaterial_m8F42CB021C6789107D16F2C0668CDA1562B06448,
+	PuttingGreenBuilder_MakeCube_m5DCAA2497860B96A54B1868586A536533047860D,
+	PuttingGreenBuilder_MakeCylinder_mDA49B85635E99DA30B4FDF44C48781DD16DC17C2,
+	PuttingGreenBuilder__ctor_mAE7B13832B33B37E0B264C0BE86A719D3072DF98,
+	RangeLaunchDemo_Update_m1EE62095815B0ECF6AE75B08E5593EE74C9132CA,
+	RangeLaunchDemo__ctor_m8EAA7932FFBFBA1F2FAB73F8121EAEB25BB5037B,
 	SpatialDebug_get_Enabled_m058EFA679F4A978033FA355ACD5FE6B683B70A2D,
 	SpatialDebug_set_Enabled_mFB07E6C15121982AD22CE1154982628247639447,
 	SpatialDebug_Line_m39466F4097FA9BE48AF25E723AFB70BEDFFB4DE2,
@@ -308,10 +324,10 @@ extern void Visual__ctor_mEAAAEA0546B162D34AECCA8350D175F8563F3905_AdjustorThunk
 extern void Demo__ctor_m4645FB3C443CEAFB1F3D66542CCDF8D31D0522E9_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] = 
 {
-	{ 0x06000054, Visual__ctor_mEAAAEA0546B162D34AECCA8350D175F8563F3905_AdjustorThunk },
-	{ 0x0600007B, Demo__ctor_m4645FB3C443CEAFB1F3D66542CCDF8D31D0522E9_AdjustorThunk },
+	{ 0x0600005C, Visual__ctor_mEAAAEA0546B162D34AECCA8350D175F8563F3905_AdjustorThunk },
+	{ 0x06000083, Demo__ctor_m4645FB3C443CEAFB1F3D66542CCDF8D31D0522E9_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[147] = 
+static const int32_t s_InvokerIndices[155] = 
 {
 	13476,
 	10380,
@@ -331,9 +347,9 @@ static const int32_t s_InvokerIndices[147] =
 	4430,
 	13799,
 	13799,
-	20478,
+	20480,
 	13799,
-	20478,
+	20480,
 	13799,
 	2922,
 	9580,
@@ -365,21 +381,29 @@ static const int32_t s_InvokerIndices[147] =
 	13799,
 	10172,
 	13799,
-	20304,
+	13799,
+	13799,
+	19277,
+	14776,
+	14529,
+	13799,
+	13799,
+	13799,
+	20306,
+	19987,
+	15547,
+	15547,
+	15544,
+	16428,
+	16351,
+	15543,
+	20480,
+	20306,
+	20290,
 	19985,
-	15545,
-	15545,
-	15542,
-	16426,
-	16349,
-	15541,
-	20478,
-	20304,
-	20288,
-	19983,
 	13324,
 	10229,
-	20288,
+	20290,
 	13799,
 	13799,
 	13799,
@@ -394,15 +418,15 @@ static const int32_t s_InvokerIndices[147] =
 	10953,
 	13289,
 	13289,
-	20288,
+	20290,
 	13799,
 	1857,
 	13799,
 	13799,
 	13799,
-	20288,
-	20478,
-	20478,
+	20290,
+	20480,
+	20480,
 	13799,
 	13799,
 	13799,
@@ -419,13 +443,13 @@ static const int32_t s_InvokerIndices[147] =
 	13799,
 	13799,
 	10172,
-	19957,
-	18450,
+	19959,
+	18452,
 	13799,
 	13799,
 	13799,
 	10172,
-	19957,
+	19959,
 	13799,
 	13799,
 	13799,
@@ -433,10 +457,10 @@ static const int32_t s_InvokerIndices[147] =
 	2138,
 	2142,
 	333,
-	18747,
+	18749,
 	13799,
 	2552,
-	20478,
+	20480,
 	13799,
 	13799,
 	13799,
@@ -465,7 +489,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	147,
+	155,
 	s_methodPointers,
 	2,
 	s_adjustorThunks,

@@ -157,7 +157,7 @@ static const int32_t s_InvokerIndices[55] =
 	10172,
 	10172,
 	13799,
-	20478,
+	20480,
 	13799,
 	13799,
 	13799,
@@ -165,7 +165,7 @@ static const int32_t s_InvokerIndices[55] =
 	13799,
 	13799,
 	2743,
-	19269,
+	19271,
 	13799,
 	13799,
 	13799,
@@ -176,7 +176,7 @@ static const int32_t s_InvokerIndices[55] =
 	13799,
 	13799,
 	13799,
-	20478,
+	20480,
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_XR_Interaction_Toolkit_Samples_InteractionSimulator_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_XR_Interaction_Toolkit_Samples_InteractionSimulator_CodeGenModule = 
