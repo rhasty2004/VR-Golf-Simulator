@@ -57,6 +57,7 @@
           {
             "name": "AnimationClip",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
               "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
@@ -70,6 +71,7 @@
           {
             "name": "Animator",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
               "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
@@ -83,6 +85,7 @@
           {
             "name": "AnimatorController",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
               "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
@@ -466,6 +469,7 @@
           {
             "name": "LineRenderer",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
@@ -724,6 +728,7 @@
           {
             "name": "SkinnedMeshRenderer",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
@@ -745,6 +750,7 @@
           {
             "name": "SortingGroup",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
               "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
@@ -1415,6 +1421,7 @@
           {
             "name": "CharacterController",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
               "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
