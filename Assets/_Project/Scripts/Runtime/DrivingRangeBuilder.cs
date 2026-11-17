@@ -73,6 +73,7 @@ public class DrivingRangeBuilder : MonoBehaviour
         Transform signs = Group("04 - Yardage Signs");
 
         Transform trees = Group("05 - Trees and Scenery");
+        Transform nets = Group("06 - Safety Netting");
 
 
 
@@ -85,6 +86,7 @@ public class DrivingRangeBuilder : MonoBehaviour
         BuildSigns(signs);
 
         BuildTrees(trees);
+        BuildSafetyNetting(nets);
 
 
 
@@ -510,6 +512,73 @@ public class DrivingRangeBuilder : MonoBehaviour
 
 
 
+    // Builds visual perimeter netting without changing the existing range objects.
+    private void BuildSafetyNetting(Transform parent)
+    {
+        const float height = 22f;
+        const float halfWidth = 56f;
+        const float poleSpacing = 20f;
+        const float strandSpacing = 4f;
+        const float rowSpacing = 2f;
+        float back = FieldLength + 5f;
+        Color poleColor = new Color(0.09f, 0.10f, 0.11f);
+        Color netColor = new Color(0.36f, 0.39f, 0.40f);
+
+        for (float z = 0f; z < back; z += poleSpacing)
+        {
+            Box("Left Safety Pole", new Vector3(-halfWidth, height / 2f, z),
+                new Vector3(0.3f, height, 0.3f), poleColor, parent);
+            Box("Right Safety Pole", new Vector3(halfWidth, height / 2f, z),
+                new Vector3(0.3f, height, 0.3f), poleColor, parent);
+        }
+        Box("Rear Left Pole", new Vector3(-halfWidth, height / 2f, back),
+            new Vector3(0.3f, height, 0.3f), poleColor, parent);
+        Box("Rear Right Pole", new Vector3(halfWidth, height / 2f, back),
+            new Vector3(0.3f, height, 0.3f), poleColor, parent);
+
+        var vertices = new System.Collections.Generic.List<Vector3>();
+        var indices = new System.Collections.Generic.List<int>();
+        System.Action<Vector3, Vector3> line = (a, b) =>
+        {
+            int i = vertices.Count;
+            vertices.Add(a);
+            vertices.Add(b);
+            indices.Add(i);
+            indices.Add(i + 1);
+        };
+
+        foreach (float x in new float[] { -halfWidth, halfWidth })
+        {
+            for (float z = 0f; z < back; z += strandSpacing)
+                line(new Vector3(x, 0f, z), new Vector3(x, height, z));
+            line(new Vector3(x, 0f, back), new Vector3(x, height, back));
+            for (float y = 0f; y <= height; y += rowSpacing)
+                line(new Vector3(x, y, 0f), new Vector3(x, y, back));
+        }
+        for (float x = -halfWidth; x < halfWidth; x += strandSpacing)
+            line(new Vector3(x, 0f, back), new Vector3(x, height, back));
+        for (float y = 0f; y <= height; y += rowSpacing)
+            line(new Vector3(-halfWidth, y, back), new Vector3(halfWidth, y, back));
+
+        GameObject net = new GameObject("Safety Net Mesh");
+        net.transform.SetParent(parent, false);
+        Mesh mesh = new Mesh();
+        mesh.name = "Driving Range Safety Net";
+        mesh.SetVertices(vertices);
+        mesh.SetIndices(indices.ToArray(), MeshTopology.Lines, 0);
+        mesh.RecalculateBounds();
+        net.AddComponent<MeshFilter>().sharedMesh = mesh;
+        MeshRenderer renderer = net.AddComponent<MeshRenderer>();
+        Shader shader = Shader.Find("Sprites/Default");
+        if (shader == null) shader = cachedShader;
+        if (shader != null)
+        {
+            Material material = new Material(shader);
+            material.color = netColor;
+            renderer.sharedMaterial = material;
+        }
+    }
+
     private void Tree(string name, float x, float z, float size, Transform parent)
 
     {
@@ -767,5 +836,3 @@ public class DrivingRangeBuilder : MonoBehaviour
     }
 
 }
-
-
