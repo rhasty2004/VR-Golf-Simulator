@@ -20,15 +20,9 @@
             "name": "NavMeshSettings",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -48,9 +42,7 @@
         "dependencies": [
           {
             "name": "Animation",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -58,12 +50,9 @@
             "name": "AnimationClip",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -72,12 +61,9 @@
             "name": "Animator",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -86,12 +72,9 @@
             "name": "AnimatorController",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -140,27 +123,16 @@
             "name": "AudioBehaviour",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "AudioClip",
-            "scenes": [
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -168,14 +140,9 @@
             "name": "AudioListener",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -187,50 +154,14 @@
             "icon": null
           },
           {
-            "name": "AudioMixer",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
-            "name": "AudioMixerGroup",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
-            "name": "AudioMixerSnapshot",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
             "name": "AudioResource",
-            "scenes": [
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
-            ],
-            "dependencyType": 0,
+            "scenes": [],
+            "dependencyType": 1,
             "icon": null
           },
           {
             "name": "AudioSource",
-            "scenes": [
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -278,14 +209,9 @@
             "name": "Camera",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -306,13 +232,9 @@
             "name": "Cubemap",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -333,15 +255,9 @@
             "name": "EditorExtension",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -356,15 +272,9 @@
             "name": "GameObject",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -397,15 +307,9 @@
             "name": "LevelGameManager",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -414,14 +318,9 @@
             "name": "Light",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -434,18 +333,13 @@
           },
           {
             "name": "LightProbes",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "LightingSettings",
-            "scenes": [
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -453,15 +347,9 @@
             "name": "LightmapSettings",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -470,14 +358,9 @@
             "name": "LineRenderer",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -492,15 +375,9 @@
             "name": "Material",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -509,14 +386,9 @@
             "name": "Mesh",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -525,14 +397,9 @@
             "name": "MeshFilter",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -541,14 +408,9 @@
             "name": "MeshRenderer",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -557,15 +419,9 @@
             "name": "MonoBehaviour",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -580,15 +436,9 @@
             "name": "MonoScript",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -597,15 +447,9 @@
             "name": "NamedObject",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -644,13 +488,9 @@
             "name": "RectTransform",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -665,15 +505,9 @@
             "name": "RenderSettings",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -706,15 +540,9 @@
             "name": "Shader",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/_Project/Scenes/SpatialDebugDemo.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -729,14 +557,9 @@
             "name": "SkinnedMeshRenderer",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Hands/1.9.0/HandVisualizer/HandVisualizer.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -751,12 +574,9 @@
             "name": "SortingGroup",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -765,22 +585,16 @@
             "name": "Sprite",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "SpriteAtlas",
-            "scenes": [
-              "Assets/_Project/Scenes/RaymondHasty.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -1372,19 +1186,13 @@
         "dependencies": [
           {
             "name": "ParticleSystem",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "ParticleSystemRenderer",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           }
@@ -1397,12 +1205,8 @@
             "name": "BoxCollider",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
-              "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/PuttingPractice.unity",
+              "Assets/_Project/Scenes/RaymondHasty.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1411,9 +1215,8 @@
             "name": "CapsuleCollider",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
-              "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity"
+              "Assets/_Project/Scenes/PuttingPractice.unity",
+              "Assets/_Project/Scenes/RaymondHasty.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1422,12 +1225,9 @@
             "name": "CharacterController",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1441,12 +1241,9 @@
           {
             "name": "MeshCollider",
             "scenes": [
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1460,6 +1257,7 @@
           {
             "name": "PhysicsMaterial",
             "scenes": [
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity"
             ],
             "dependencyType": 0,
@@ -1469,12 +1267,9 @@
             "name": "Rigidbody",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1483,9 +1278,9 @@
             "name": "SphereCollider",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -2265,13 +2060,8 @@
             "name": "Font",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
-              "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/PuttingPractice.unity",
+              "Assets/_Project/Scenes/RaymondHasty.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -2280,6 +2070,7 @@
             "name": "TextMesh",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity"
             ],
             "dependencyType": 0,
@@ -2335,13 +2126,9 @@
             "name": "Canvas",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -2349,8 +2136,8 @@
           {
             "name": "CanvasGroup",
             "scenes": [
-              "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
+              "Assets/_Project/Scenes/PuttingPractice.unity",
+              "Assets/_Project/Scenes/RaymondHasty.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -2359,13 +2146,9 @@
             "name": "CanvasRenderer",
             "scenes": [
               "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
-              "Assets/Samples/XR Hands/1.9.0/Gestures/HandGestures.unity",
-              "Assets/Samples/XR Hands/1.9.0/Hand Capture/HandCapture.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Spatial Keyboard/KeyboardDemo.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Starter Assets/DemoScene.unity",
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/World Space UI/DemoScene.unity"
+              "Assets/_Project/Scenes/ZachHumphries.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -2555,18 +2338,8 @@
         "name": "Video",
         "dependencies": [
           {
-            "name": "VideoClip",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
-            "dependencyType": 0,
-            "icon": null
-          },
-          {
             "name": "VideoPlayer",
-            "scenes": [
-              "Assets/Samples/XR Interaction Toolkit/3.5.1/Hands Interaction Demo/HandsDemoScene.unity"
-            ],
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           }

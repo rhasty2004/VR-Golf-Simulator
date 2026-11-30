@@ -42,6 +42,8 @@ public sealed class PuttingGreenBuilder : MonoBehaviour
         MakeCube("Putting Surface", root, new Vector3(0, greenHeight, 0),
             new Vector3(greenSize.x, 0.08f, greenSize.y), grass);
 
+        BuildPerimeterWalls(root);
+
         Vector2[] cups = { new Vector2(-7f, 4.8f), new Vector2(7f, 4.8f), new Vector2(0f, -5.2f) };
         for (int i = 0; i < cups.Length; i++)
         {
@@ -74,6 +76,59 @@ public sealed class PuttingGreenBuilder : MonoBehaviour
         Material material = new Material(shader);
         material.color = color;
         return material;
+    }
+
+    private void BuildPerimeterWalls(Transform parent)
+    {
+        // Low retaining walls keep a rolling ball on the green without blocking the view.
+        // Their inside faces sit just beyond the fringe, leaving the full green playable.
+        const float wallThickness = 0.28f;
+        const float wallHeight = 0.38f;
+        const float capHeight = 0.075f;
+        const float border = 0.92f;
+
+        float halfWidth = greenSize.x * 0.5f + border;
+        float halfLength = greenSize.y * 0.5f + border;
+        float wallY = greenHeight + wallHeight * 0.5f - 0.04f;
+        float capY = greenHeight + wallHeight - 0.04f;
+
+        Material stone = MakeMaterial(new Color(0.18f, 0.22f, 0.20f));
+        Material cap = MakeMaterial(new Color(0.72f, 0.75f, 0.67f));
+        Material post = MakeMaterial(new Color(0.34f, 0.20f, 0.10f));
+
+        MakeCube("North Ball Stop Wall", parent, new Vector3(0f, wallY, halfLength),
+            new Vector3(greenSize.x + border * 2f + wallThickness, wallHeight, wallThickness), stone);
+        MakeCube("South Ball Stop Wall", parent, new Vector3(0f, wallY, -halfLength),
+            new Vector3(greenSize.x + border * 2f + wallThickness, wallHeight, wallThickness), stone);
+        MakeCube("East Ball Stop Wall", parent, new Vector3(halfWidth, wallY, 0f),
+            new Vector3(wallThickness, wallHeight, greenSize.y + border * 2f + wallThickness), stone);
+        MakeCube("West Ball Stop Wall", parent, new Vector3(-halfWidth, wallY, 0f),
+            new Vector3(wallThickness, wallHeight, greenSize.y + border * 2f + wallThickness), stone);
+
+        // Pale capstones and warm wooden posts make the border read as a landscaped green.
+        MakeCube("North Wall Cap", parent, new Vector3(0f, capY, halfLength),
+            new Vector3(greenSize.x + border * 2f + 0.46f, capHeight, 0.42f), cap);
+        MakeCube("South Wall Cap", parent, new Vector3(0f, capY, -halfLength),
+            new Vector3(greenSize.x + border * 2f + 0.46f, capHeight, 0.42f), cap);
+        MakeCube("East Wall Cap", parent, new Vector3(halfWidth, capY, 0f),
+            new Vector3(0.42f, capHeight, greenSize.y + border * 2f + 0.46f), cap);
+        MakeCube("West Wall Cap", parent, new Vector3(-halfWidth, capY, 0f),
+            new Vector3(0.42f, capHeight, greenSize.y + border * 2f + 0.46f), cap);
+
+        Vector3[] corners =
+        {
+            new Vector3(-halfWidth, greenHeight + 0.34f, -halfLength),
+            new Vector3(-halfWidth, greenHeight + 0.34f, halfLength),
+            new Vector3(halfWidth, greenHeight + 0.34f, -halfLength),
+            new Vector3(halfWidth, greenHeight + 0.34f, halfLength)
+        };
+
+        for (int i = 0; i < corners.Length; i++)
+        {
+            MakeCylinder("Decorative Corner Post " + (i + 1), parent, corners[i], 0.34f, 0.68f, post);
+            MakeCylinder("Corner Post Cap " + (i + 1), parent,
+                corners[i] + Vector3.up * 0.37f, 0.42f, 0.09f, cap);
+        }
     }
 
     private static GameObject MakeCube(string name, Transform parent, Vector3 position, Vector3 size, Material material)
