@@ -30,6 +30,7 @@ public sealed class PuttingGreenBuilder : MonoBehaviour
         Material grass = MakeMaterial(new Color(0.16f, 0.39f, 0.18f));
         Material fringe = MakeMaterial(new Color(0.25f, 0.43f, 0.20f));
         Material cupMat = MakeMaterial(new Color(0.045f, 0.055f, 0.045f));
+        Material cupRimMat = MakeMaterial(new Color(0.82f, 0.83f, 0.75f));
         Material[] flagMats = {
             MakeMaterial(new Color(0.92f, 0.19f, 0.13f)),
             MakeMaterial(new Color(0.12f, 0.42f, 0.92f)),
@@ -51,7 +52,12 @@ public sealed class PuttingGreenBuilder : MonoBehaviour
             Transform pin = new GameObject("Pin " + (i + 1)).transform;
             pin.SetParent(root, false);
             pin.localPosition = new Vector3(p.x, greenHeight + 0.05f, p.y);
-            MakeCylinder("Cup " + (i + 1), pin, new Vector3(0, -0.028f, 0), 0.21f, 0.018f, cupMat);
+            // The rim sits visibly above the flat green, with a dark non-colliding
+            // center that reads as an open cup rather than a solid cylinder.
+            MakeVisualCylinder("Cup Rim " + (i + 1), pin, new Vector3(0, -0.007f, 0),
+                0.46f, 0.008f, cupRimMat);
+            MakeVisualCylinder("Cup Hole " + (i + 1), pin, new Vector3(0, -0.001f, 0),
+                0.37f, 0.010f, cupMat);
             MakeCylinder("Flagstick " + (i + 1), pin, new Vector3(0, 0.82f, 0), 0.025f, 1.64f, MakeMaterial(Color.white));
             GameObject flag = MakeCube("Flag " + (i + 1), pin, new Vector3(0.22f, 1.43f, 0),
                 new Vector3(0.43f, 0.24f, 0.035f), flagMats[i]);
@@ -150,6 +156,18 @@ public sealed class PuttingGreenBuilder : MonoBehaviour
         obj.transform.localPosition = position;
         obj.transform.localScale = new Vector3(diameter, height * 0.5f, diameter);
         obj.GetComponent<Renderer>().sharedMaterial = material;
+        return obj;
+    }
+
+    private static GameObject MakeVisualCylinder(string name, Transform parent, Vector3 position, float diameter, float height, Material material)
+    {
+        GameObject obj = MakeCylinder(name, parent, position, diameter, height, material);
+        Collider collider = obj.GetComponent<Collider>();
+        if (Application.isPlaying)
+            Destroy(collider);
+        else
+            DestroyImmediate(collider);
+
         return obj;
     }
 }
