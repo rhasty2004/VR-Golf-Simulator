@@ -594,7 +594,10 @@
           },
           {
             "name": "SpriteAtlas",
-            "scenes": [],
+            "scenes": [
+              "Assets/_Project/Scenes/PuttingPractice.unity",
+              "Assets/_Project/Scenes/RaymondHasty.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },

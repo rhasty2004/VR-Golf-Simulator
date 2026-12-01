@@ -925,7 +925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92405
+// Method Definition Index: 92417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody_OnSpawn_m5A03866F9E7298F1A6F9DF38883C0708ED6EFEB4 (LeanPooledRigidbody_t32C61161495F2EDE160843A0C458B2C7D79B01C2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -933,7 +933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody_OnSpawn_m5A03866F9E7
 		return;
 	}
 }
-// Method Definition Index: 92406
+// Method Definition Index: 92418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody_OnDespawn_m9B03454599C48382AE88CAA54A46669B86296E81 (LeanPooledRigidbody_t32C61161495F2EDE160843A0C458B2C7D79B01C2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -958,7 +958,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody_OnDespawn_m9B0345459
 		return;
 	}
 }
-// Method Definition Index: 92407
+// Method Definition Index: 92419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody__ctor_m1DFB22AA56CFA7547E5E23CFAFE5A8A7D0734346 (LeanPooledRigidbody_t32C61161495F2EDE160843A0C458B2C7D79B01C2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -975,7 +975,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody__ctor_m1DFB22AA56CFA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92408
+// Method Definition Index: 92420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody2D_OnSpawn_mD4C09B2A3A926BC8287192BCB49C268AF07111B1 (LeanPooledRigidbody2D_tAF7288C556B51D504F06483599C9E6F972F9C4E4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -983,7 +983,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody2D_OnSpawn_mD4C09B2A3
 		return;
 	}
 }
-// Method Definition Index: 92409
+// Method Definition Index: 92421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody2D_OnDespawn_mB6E1E0154CDF83A7C6604D0FE8D3A5FC18E387BF (LeanPooledRigidbody2D_tAF7288C556B51D504F06483599C9E6F972F9C4E4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1006,7 +1006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody2D_OnDespawn_mB6E1E01
 		return;
 	}
 }
-// Method Definition Index: 92410
+// Method Definition Index: 92422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody2D__ctor_m354340A39D3201EA7204DACAC64A13EC598FD1C6 (LeanPooledRigidbody2D_tAF7288C556B51D504F06483599C9E6F972F9C4E4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1023,7 +1023,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPooledRigidbody2D__ctor_m354340A39D3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92423
+// Method Definition Index: 92435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Prefab_m9051B94D548297C53B949508D3CECB14E253AD1A (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1057,7 +1057,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 92424
+// Method Definition Index: 92436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanGameObjectPool_get_Prefab_mB08EC76DF6C14AE53D92340386586B2A770AB0B3 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1066,7 +1066,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_0;
 	}
 }
-// Method Definition Index: 92425
+// Method Definition Index: 92437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Notification_m4777C3000A64787614B64B1F94591C330FF94B54 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1076,7 +1076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Notification_m477
 		return;
 	}
 }
-// Method Definition Index: 92426
+// Method Definition Index: 92438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Notification_m8A33B200ACCF821EC215D9E2E6B044B030001C89 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1085,7 +1085,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Notification_m
 		return L_0;
 	}
 }
-// Method Definition Index: 92427
+// Method Definition Index: 92439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Strategy_m2ECF557A8F9E120853F66A96EC6DBA84E208D168 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1095,7 +1095,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Strategy_m2ECF557
 		return;
 	}
 }
-// Method Definition Index: 92428
+// Method Definition Index: 92440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Strategy_m1CC5E0EEC9F29E3D5AE7B2C45B34F682A0268ED8 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1104,7 +1104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Strategy_m1CC5
 		return L_0;
 	}
 }
-// Method Definition Index: 92429
+// Method Definition Index: 92441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Preload_m09BC439A4E81F8C2F096FE4CA868FC9C991C3CE8 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1114,7 +1114,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Preload_m09BC439A
 		return;
 	}
 }
-// Method Definition Index: 92430
+// Method Definition Index: 92442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Preload_m88BCC1128968FB1A193975A71FFFA7D848D1CE74 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1123,7 +1123,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Preload_m88BCC
 		return L_0;
 	}
 }
-// Method Definition Index: 92431
+// Method Definition Index: 92443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Capacity_mAF6986CC8B940420FFD74D7980D1BF7F2842BDDE (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1133,7 +1133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Capacity_mAF6986C
 		return;
 	}
 }
-// Method Definition Index: 92432
+// Method Definition Index: 92444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Capacity_m0B35CF166B957BABC2426C1E0AD3A376A14DAF9A (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1142,7 +1142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Capacity_m0B35
 		return L_0;
 	}
 }
-// Method Definition Index: 92433
+// Method Definition Index: 92445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Recycle_m7ACAA8543E206698354D22AC437AAE48E4647CE8 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1152,7 +1152,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Recycle_m7ACAA854
 		return;
 	}
 }
-// Method Definition Index: 92434
+// Method Definition Index: 92446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Recycle_m1BD456C0D38F600C65B21CB880531F622774B3DC (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1161,7 +1161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Recycle_m1BD456C0
 		return L_0;
 	}
 }
-// Method Definition Index: 92435
+// Method Definition Index: 92447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Persist_m299EBDA1B0D8037D872352D75F40814E3B47C4BC (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1171,7 +1171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Persist_m299EBDA1
 		return;
 	}
 }
-// Method Definition Index: 92436
+// Method Definition Index: 92448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Persist_m022F55BC5D55E89CC02164E0077D5DDDC4AE4E33 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1180,7 +1180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Persist_m022F55BC
 		return L_0;
 	}
 }
-// Method Definition Index: 92437
+// Method Definition Index: 92449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Stamp_m745C7CE32EC175009B1DAABE97405F63D5759BDC (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1190,7 +1190,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Stamp_m745C7CE32E
 		return;
 	}
 }
-// Method Definition Index: 92438
+// Method Definition Index: 92450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Stamp_mAA24369DC58EC735B59B62681951CF31928C2104 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1199,7 +1199,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Stamp_mAA24369DC5
 		return L_0;
 	}
 }
-// Method Definition Index: 92439
+// Method Definition Index: 92451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Warnings_mA1D37F8F6FAC8571D05F965D9BC4215DBAEB3D24 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1209,7 +1209,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_set_Warnings_mA1D37F8
 		return;
 	}
 }
-// Method Definition Index: 92440
+// Method Definition Index: 92452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Warnings_m11A0BBCDB0BFD003FDF6B67CFF9B8A3A68040D0E (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1218,7 +1218,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Warnings_m11A0BBC
 		return L_0;
 	}
 }
-// Method Definition Index: 92441
+// Method Definition Index: 92453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* LeanGameObjectPool_get_DeactivatedChild_mBD86E6252EEAE23B25D0A40546368D62A86F0CAF (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1267,7 +1267,7 @@ IL_003e:
 		return L_8;
 	}
 }
-// Method Definition Index: 92442
+// Method Definition Index: 92454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TryFindPoolByPrefab_m4E275D7CEA46998E85FF56291C87B3614128AB06 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042** ___1_foundPool, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1289,7 +1289,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TryFindPoolByPrefab_m
 		return L_3;
 	}
 }
-// Method Definition Index: 92443
+// Method Definition Index: 92455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TryFindPoolByClone_m3CAD7F57434A583096F98DCDFDE86B517A980F1C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042** ___1_pool, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1450,7 +1450,7 @@ IL_0078:
 		return L_23;
 	}
 }
-// Method Definition Index: 92444
+// Method Definition Index: 92456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Spawned_m7CDD4DBA0914B4172A8FFDC7D921991BB300A671 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1473,7 +1473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Spawned_m7CDD4
 		return ((int32_t)il2cpp_codegen_add(L_1, L_3));
 	}
 }
-// Method Definition Index: 92445
+// Method Definition Index: 92457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Despawned_m99BE7207607AB82DDA0AA1C6AA9F71DCD8331650 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1491,7 +1491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Despawned_m99B
 		return L_1;
 	}
 }
-// Method Definition Index: 92446
+// Method Definition Index: 92458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Total_mF796FBB103CB66E0EC87DBAFA65650122F0887D2 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1503,7 +1503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LeanGameObjectPool_get_Total_mF796FBB
 		return ((int32_t)il2cpp_codegen_add(L_0, L_1));
 	}
 }
-// Method Definition Index: 92447
+// Method Definition Index: 92459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Spawn_m2C3821D759527D5AEFEADAAA20779A3D8CEE4A4C (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1515,7 +1515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Spawn_m2C3821D759527D
 		return;
 	}
 }
-// Method Definition Index: 92448
+// Method Definition Index: 92460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Spawn_m461FB13397E523D2B445F4BA56FEBF4380CDE526 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1533,7 +1533,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Spawn_m461FB13397E523
 		return;
 	}
 }
-// Method Definition Index: 92449
+// Method Definition Index: 92461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanGameObjectPool_Spawn_m0E7D3B4AC47D7C760174A469182AB5728CBFC31E (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, bool ___1_worldPositionStays, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1548,7 +1548,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_3;
 	}
 }
-// Method Definition Index: 92450
+// Method Definition Index: 92462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanGameObjectPool_Spawn_m1937D5F6B3F02B1E05834236497D4D204CC3D04B (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rotation, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___2_parent, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1564,7 +1564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651
 		return L_4;
 	}
 }
-// Method Definition Index: 92451
+// Method Definition Index: 92463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TrySpawn_mB1309F31C59FCE5B1C4296FD2E4F5F264074EEEA (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** ___0_clone, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, bool ___2_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1666,7 +1666,7 @@ IL_0053:
 		return L_24;
 	}
 }
-// Method Definition Index: 92452
+// Method Definition Index: 92464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TrySpawn_m279EB3856CD6EAEC2616FEAF2DDEECF1128C5B71 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** ___0_clone, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_rotation, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_parent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1753,7 +1753,7 @@ IL_004b:
 		return L_20;
 	}
 }
-// Method Definition Index: 92453
+// Method Definition Index: 92465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TrySpawn_m37D18E6940B06F8EF7A127B8EACD37E6B767E3B0 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** ___0_clone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1818,7 +1818,7 @@ IL_0023:
 		return L_12;
 	}
 }
-// Method Definition Index: 92454
+// Method Definition Index: 92466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TrySpawn_m65129C7B02CE2F7413A5871CFD8EB40FFE89FA09 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** ___0_clone, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_localPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_localRotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_localScale, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_parent, bool ___5_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2043,7 +2043,7 @@ IL_010f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92455
+// Method Definition Index: 92467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnOldest_mA98A5123DEDB1BCEFEFC669EF8AAFA559593A9A3 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2055,7 +2055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnOldest_mA98A51
 		return;
 	}
 }
-// Method Definition Index: 92456
+// Method Definition Index: 92468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanGameObjectPool_TryDespawnOldest_m21CBE4509E45ECE2B296005C75564930CEB307E7 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** ___0_clone, bool ___1_registerDespawned, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2133,7 +2133,7 @@ IL_004a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92457
+// Method Definition Index: 92469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnAll_mC2BC7B6B973F896B8D6EE9C73E7FB035F4CB1E96 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2142,7 +2142,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnAll_mC2BC7B6B9
 		return;
 	}
 }
-// Method Definition Index: 92458
+// Method Definition Index: 92470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnAll_m97AF38288945C693DDD2462EA9E31D2996D4FD1A (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, bool ___0_cleanLinks, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2268,7 +2268,7 @@ IL_007b:
 		return;
 	}
 }
-// Method Definition Index: 92459
+// Method Definition Index: 92471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Despawn_m58AE250BC9595BEE17AC2CF7D30D791E2BEE71F7 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2381,7 +2381,7 @@ IL_0072:
 		return;
 	}
 }
-// Method Definition Index: 92460
+// Method Definition Index: 92472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Detach_m5FA84DDDD46B58608013EF56D55B85D3E0943042 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, bool ___1_cleanLinks, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2549,7 +2549,7 @@ IL_00aa:
 		return;
 	}
 }
-// Method Definition Index: 92461
+// Method Definition Index: 92473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_PreloadOneMore_m2FA25F2CFDD53BED42AF18B96B3283A97B60C22A (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2669,7 +2669,7 @@ IL_00a8:
 		return;
 	}
 }
-// Method Definition Index: 92462
+// Method Definition Index: 92474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_PreloadAll_m839A2BA83600BE5A1FD80C9C767C8327B8DC0A97 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2751,7 +2751,7 @@ IL_004f:
 		return;
 	}
 }
-// Method Definition Index: 92463
+// Method Definition Index: 92475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Clean_m168E21263BB246747704A7B6B0E49FC8261FD121 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2802,7 +2802,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 92464
+// Method Definition Index: 92476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_GetClones_m91BD69315604B882933DBAB947525C7E3C7713F6 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___0_gameObjects, bool ___1_addSpawnedClones, bool ___2_addDespawnedClones, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2861,7 +2861,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 92465
+// Method Definition Index: 92477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Awake_mD15B8A3369D421246E85EE311904AEB5605BDB07 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2899,7 +2899,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 92466
+// Method Definition Index: 92478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnEnable_mECC57B643BB7006FDC77CF0FE6782C44A9357322 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2922,7 +2922,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnEnable_mECC57B643BB
 		return;
 	}
 }
-// Method Definition Index: 92467
+// Method Definition Index: 92479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnDisable_m02B5A9FCC59A61DA6AA933501BAEDB7144551F11 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2945,7 +2945,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnDisable_m02B5A9FCC5
 		return;
 	}
 }
-// Method Definition Index: 92468
+// Method Definition Index: 92480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnDestroy_m7E9537047D8E74C3BB1AE473B233B65C3B4195DF (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3108,7 +3108,7 @@ IL_007e:
 		return;
 	}
 }
-// Method Definition Index: 92469
+// Method Definition Index: 92481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_Update_m41C58D2E4B59B53F09BB0B50CEBFFCE0D2236FDA (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3218,7 +3218,7 @@ IL_0086:
 		return;
 	}
 }
-// Method Definition Index: 92470
+// Method Definition Index: 92482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_RegisterPrefab_m2A1568FCD4B06D2972ECE6343FA97CDA99422ED2 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3285,7 +3285,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 92471
+// Method Definition Index: 92483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_UnregisterPrefab_m87945B3017A1C1434574B8AC9490E0494A8FC975 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3350,7 +3350,7 @@ IL_003f:
 		return;
 	}
 }
-// Method Definition Index: 92472
+// Method Definition Index: 92484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnWithDelay_mC8207574A1B1F538425FF426B2132B43CFC87C99 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, float ___1_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3473,7 +3473,7 @@ IL_0052:
 		return;
 	}
 }
-// Method Definition Index: 92473
+// Method Definition Index: 92485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_TryDespawn_m22A0C2BE0C75F523BBF2E4F64DA7F44282D10986 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3535,7 +3535,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 92474
+// Method Definition Index: 92486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_DespawnNow_m969F4046EDAA5738F183932A232914A8B72CD549 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, bool ___1_register, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3597,7 +3597,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 92475
+// Method Definition Index: 92487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanGameObjectPool_CreateClone_m8B8A1645F7544B33532DCD5FB505055B26D73B2C (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_localPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_localRotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_localScale, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_parent, bool ___4_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3660,7 +3660,7 @@ IL_0058:
 		return L_17;
 	}
 }
-// Method Definition Index: 92476
+// Method Definition Index: 92488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanGameObjectPool_DoInstantiate_m81E61289D815805C9992E985440A93B9C4B8F677 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_localPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_localRotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_localScale, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_parent, bool ___5_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3721,7 +3721,7 @@ IL_000e:
 		return L_15;
 	}
 }
-// Method Definition Index: 92477
+// Method Definition Index: 92489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_SpawnClone_mA5963563F1E2655A24C222A08BAAB6F977233346 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_localPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_localRotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_localScale, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_parent, bool ___5_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3821,7 +3821,7 @@ IL_0074:
 		return;
 	}
 }
-// Method Definition Index: 92478
+// Method Definition Index: 92490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_InvokeOnSpawn_mB709125502EDDD442874B332D42C541473EE3E52 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3966,7 +3966,7 @@ IL_009b:
 		return;
 	}
 }
-// Method Definition Index: 92479
+// Method Definition Index: 92491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_InvokeOnDespawn_m182C880E915D62E6AAAEAC03E3889DFB27B73735 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4111,7 +4111,7 @@ IL_009b:
 		return;
 	}
 }
-// Method Definition Index: 92480
+// Method Definition Index: 92492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_MergeSpawnedClonesToList_mE046BBEDFDFD9A0954798202615B01E5FF1432DE (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4148,7 +4148,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 92481
+// Method Definition Index: 92493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnBeforeSerialize_mBA7BFC419C77E2A800BFE87E7CFCDF3B20A0366A (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4157,7 +4157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnBeforeSerialize_mBA
 		return;
 	}
 }
-// Method Definition Index: 92482
+// Method Definition Index: 92494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool_OnAfterDeserialize_mBFB2B540D2B27357970FF21F29C1585F2BA0A5C4 (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4224,7 +4224,7 @@ IL_0045:
 		return;
 	}
 }
-// Method Definition Index: 92483
+// Method Definition Index: 92495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool__ctor_m3A82B650AC086293CD5E22255D8E45B24A37D1FD (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4262,7 +4262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool__ctor_m3A82B650AC0862
 		return;
 	}
 }
-// Method Definition Index: 92484
+// Method Definition Index: 92496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool__cctor_m81593D7BC26898AAD656C20800E68BFC275DAE4B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4302,7 +4302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanGameObjectPool__cctor_m81593D7BC2689
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92485
+// Method Definition Index: 92497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Delay__ctor_m694B28A7BA89D5EEAD474F4E9435C1C3FDF5288C (Delay_tE343AB07445CEFA8182ED5A773510029522EAC07* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4335,7 +4335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Delay__ctor_m694B28A7BA89D5EEAD474F4E943
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92489
+// Method Definition Index: 92501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanPool_Spawn_m311DE7763A799BDF6009195B60755E73AD529D72 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, bool ___2_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4431,7 +4431,7 @@ IL_0046:
 		return L_24;
 	}
 }
-// Method Definition Index: 92490
+// Method Definition Index: 92502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanPool_Spawn_m94274783EBCDB82A1CBBC8ED3356BBFD911772C8 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_rotation, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_parent, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4509,7 +4509,7 @@ IL_003a:
 		return L_19;
 	}
 }
-// Method Definition Index: 92491
+// Method Definition Index: 92503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanPool_Spawn_mA4E23473625C234327F25F55D378A0EAD4C4119C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4565,7 +4565,7 @@ IL_0015:
 		return L_11;
 	}
 }
-// Method Definition Index: 92492
+// Method Definition Index: 92504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* LeanPool_Spawn_m775511A9BD31300E4D47C2E13D26EAA0D75F71EE (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_prefab, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_localPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___2_localRotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_localScale, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_parent, bool ___5_worldPositionStays, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4696,7 +4696,7 @@ IL_0087:
 		return (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
 	}
 }
-// Method Definition Index: 92493
+// Method Definition Index: 92505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool_DespawnAll_m4817C3990619FBD12232F758CF9E53371228917D (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4778,7 +4778,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 92494
+// Method Definition Index: 92506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool_Despawn_m4967E864893A8E30616016D4D63F3BC98C2F3600 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_clone, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4814,7 +4814,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 92495
+// Method Definition Index: 92507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool_Despawn_m218A02F09AE4483822FCC3D6A6C7ADA8D7E68A5B (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, float ___1_delay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4925,7 +4925,7 @@ IL_0064:
 		return;
 	}
 }
-// Method Definition Index: 92496
+// Method Definition Index: 92508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool_Detach_mF08BAF0817FCB122CBDDC75DDF069AF020747850 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_clone, bool ___1_detachFromPool, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4961,7 +4961,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 92497
+// Method Definition Index: 92509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool_Detach_m587D50B440B8FFB4D1208F06EFC56328C93F323C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_clone, bool ___1_detachFromPool, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5069,7 +5069,7 @@ IL_005e:
 		return;
 	}
 }
-// Method Definition Index: 92498
+// Method Definition Index: 92510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool__cctor_m736B76B0E4AD87E943546180B09CB5920B9A1076 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5097,7 +5097,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPool__cctor_m736B76B0E4AD87E94354618
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92499
+// Method Definition Index: 92511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPoolDebugger_Start_m1B9A9E41B4BF004C5EBA15F54278AE11310DE254 (LeanPoolDebugger_tC46E7D2AC8B98647D63CE133ECDE25D852971757* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5131,7 +5131,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 92500
+// Method Definition Index: 92512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPoolDebugger_Update_mF98E4C59B0959DDB4A31EFA264AB2387C9DC9EF6 (LeanPoolDebugger_tC46E7D2AC8B98647D63CE133ECDE25D852971757* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5189,7 +5189,7 @@ IL_0051:
 		return;
 	}
 }
-// Method Definition Index: 92501
+// Method Definition Index: 92513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPoolDebugger_OnApplicationQuit_m1D800A8A4028A663AE99875CF3510B8DF97863D0 (LeanPoolDebugger_tC46E7D2AC8B98647D63CE133ECDE25D852971757* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5198,7 +5198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPoolDebugger_OnApplicationQuit_m1D80
 		return;
 	}
 }
-// Method Definition Index: 92502
+// Method Definition Index: 92514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPoolDebugger_OnDestroy_m3A960DB3AB311E11BF2B49D2473D031F20B20BC5 (LeanPoolDebugger_tC46E7D2AC8B98647D63CE133ECDE25D852971757* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5243,7 +5243,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 92503
+// Method Definition Index: 92515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanPoolDebugger_Exists_m5E68D03A714CCB12422422FDAF4240FD0C997D7D (LeanPoolDebugger_tC46E7D2AC8B98647D63CE133ECDE25D852971757* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5295,7 +5295,7 @@ IL_002f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92504
+// Method Definition Index: 92516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanPoolDebugger__ctor_m3158F54561A40D92897CF0BD79D7B693F757BD48 (LeanPoolDebugger_tC46E7D2AC8B98647D63CE133ECDE25D852971757* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5457,7 +5457,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_64;
 	}
 }
-// Method Definition Index: 92434
+// Method Definition Index: 92446
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool LeanGameObjectPool_get_Recycle_m1BD456C0D38F600C65B21CB880531F622774B3DC_inline (LeanGameObjectPool_t43331577A06C975E7E916739910884BCC4D33042* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
