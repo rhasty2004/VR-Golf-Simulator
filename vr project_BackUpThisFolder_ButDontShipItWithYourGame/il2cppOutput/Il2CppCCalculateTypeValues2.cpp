@@ -15638,10 +15638,6 @@ struct PuttingGreenBuilder_tB422872BBC67114A60FFED4DBC8D2CF4E2E40095  : public M
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___greenSize;
 	float ___greenHeight;
 };
-struct RangeLaunchDemo_t8A581AD460DD751245A21BF5750FE48289F26220  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
-{
-	GolfBallPhysics_t1A3BBE93558FE2E5CF8CBD86570C694BBBD93D2E* ___ball;
-};
 struct RecordingItemView_tC3C2CA50058CE0D4B40FE772C54471803B4B6124  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* ___m_RecordingNameText;
@@ -15781,6 +15777,10 @@ struct TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35  : public MonoBeh
 	Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* ___m_PositionTweenable;
 	QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* ___m_RotationTweenable;
 };
+struct TrayBallGrabber_tD1D846491D4801712D7172977CDE490AF77CFD88  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___throwOnRelease;
+};
 struct TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___m_HeaderText;
@@ -15833,10 +15833,12 @@ struct VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB  : public MonoB
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___driver;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___driverFace;
 	bool ___allowClubSwitching;
+	bool ___startWithDriver;
 	float ___contactRadius;
 	float ___minimumSpeed;
 	float ___putterSpeedMultiplier;
 	float ___driverSpeedMultiplier;
+	float ___driverLaunchAngle;
 	float ___maximumSpeed;
 	float ___stoppedSpeed;
 	float ___stoppedTimeRequired;
@@ -19820,7 +19822,7 @@ const Il2CppTypeDefinitionSizes g_typeDefinitionSize11637 = { sizeof(GolfBallPhy
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize11638;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize11638 = { sizeof(PuttingGreenBuilder_tB422872BBC67114A60FFED4DBC8D2CF4E2E40095), -1, 0, 0 };
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize11639;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize11639 = { sizeof(RangeLaunchDemo_t8A581AD460DD751245A21BF5750FE48289F26220), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize11639 = { sizeof(TrayBallGrabber_tD1D846491D4801712D7172977CDE490AF77CFD88), -1, 0, 0 };
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize11640;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize11640 = { sizeof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB), -1, 0, 0 };
 IL2CPP_EXTERN_C_CONST Il2CppTypeDefinitionSizes g_typeDefinitionSize11641;

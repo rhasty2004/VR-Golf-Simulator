@@ -81,8 +81,9 @@ extern void PuttingGreenBuilder_MakeCube_m5DCAA2497860B96A54B1868586A53653304786
 extern void PuttingGreenBuilder_MakeCylinder_mDA49B85635E99DA30B4FDF44C48781DD16DC17C2 (void);
 extern void PuttingGreenBuilder_MakeVisualCylinder_mFF83E9ED9A25ECD3725AC41723AA9EA51E6A9460 (void);
 extern void PuttingGreenBuilder__ctor_mAE7B13832B33B37E0B264C0BE86A719D3072DF98 (void);
-extern void RangeLaunchDemo_LaunchBall_mDF08425AFCC8B7689C0EE33EA960B901FAD58969 (void);
-extern void RangeLaunchDemo__ctor_m8EAA7932FFBFBA1F2FAB73F8121EAEB25BB5037B (void);
+extern void TrayBallGrabber_Start_m6B591425D5194C80DF4E729240C6CF5EFF4C797A (void);
+extern void TrayBallGrabber_ConfigureBall_m71B52FBB21C1BC12858D43ED7B53199347ABB9E5 (void);
+extern void TrayBallGrabber__ctor_mCDBF68AB5182BE6A5201658DEE5BAF82780548EA (void);
 extern void VirtualGolfClub_add_Hit_m8AC58EE40ABD1739C52BF70A6BAB75CABAEF2EA5 (void);
 extern void VirtualGolfClub_remove_Hit_m73492E7C0A988398708F722C9060356BA78CA1D1 (void);
 extern void VirtualGolfClub_get_CurrentFace_mDCF17865F615E3B70B9B7799D181CDAD0E2D14D4 (void);
@@ -192,7 +193,7 @@ extern void XROptimizationManager_SetRenderScale_mF24552FF18593EBFD422C6E9B68114
 extern void XROptimizationManager_SetTargetRefreshRate_mAB3488B178EE32687A9419B22BA20DDCBA5D163D (void);
 extern void XROptimizationManager_SetGazeTracking_mE0CA88EEEB6F4598420CFF2DB92E5F69B0E90E10 (void);
 extern void XROptimizationManager__ctor_mDF99666A6BD6E245E9886629DB48B26D2F4514BD (void);
-static Il2CppMethodPointer s_methodPointers[185] = 
+static Il2CppMethodPointer s_methodPointers[186] = 
 {
 	Outline_get_OutlineMode_m407E90C88C66DA2B6155740D4FB9142C355A491B,
 	Outline_set_OutlineMode_m82C5D0413E7460037A2A2BF8FB60B84C9AC17C06,
@@ -268,8 +269,9 @@ static Il2CppMethodPointer s_methodPointers[185] =
 	PuttingGreenBuilder_MakeCylinder_mDA49B85635E99DA30B4FDF44C48781DD16DC17C2,
 	PuttingGreenBuilder_MakeVisualCylinder_mFF83E9ED9A25ECD3725AC41723AA9EA51E6A9460,
 	PuttingGreenBuilder__ctor_mAE7B13832B33B37E0B264C0BE86A719D3072DF98,
-	RangeLaunchDemo_LaunchBall_mDF08425AFCC8B7689C0EE33EA960B901FAD58969,
-	RangeLaunchDemo__ctor_m8EAA7932FFBFBA1F2FAB73F8121EAEB25BB5037B,
+	TrayBallGrabber_Start_m6B591425D5194C80DF4E729240C6CF5EFF4C797A,
+	TrayBallGrabber_ConfigureBall_m71B52FBB21C1BC12858D43ED7B53199347ABB9E5,
+	TrayBallGrabber__ctor_mCDBF68AB5182BE6A5201658DEE5BAF82780548EA,
 	VirtualGolfClub_add_Hit_m8AC58EE40ABD1739C52BF70A6BAB75CABAEF2EA5,
 	VirtualGolfClub_remove_Hit_m73492E7C0A988398708F722C9060356BA78CA1D1,
 	VirtualGolfClub_get_CurrentFace_mDCF17865F615E3B70B9B7799D181CDAD0E2D14D4,
@@ -384,10 +386,10 @@ extern void Visual__ctor_mEAAAEA0546B162D34AECCA8350D175F8563F3905_AdjustorThunk
 extern void Demo__ctor_m4645FB3C443CEAFB1F3D66542CCDF8D31D0522E9_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[2] = 
 {
-	{ 0x0600007A, Visual__ctor_mEAAAEA0546B162D34AECCA8350D175F8563F3905_AdjustorThunk },
-	{ 0x060000A1, Demo__ctor_m4645FB3C443CEAFB1F3D66542CCDF8D31D0522E9_AdjustorThunk },
+	{ 0x0600007B, Visual__ctor_mEAAAEA0546B162D34AECCA8350D175F8563F3905_AdjustorThunk },
+	{ 0x060000A2, Demo__ctor_m4645FB3C443CEAFB1F3D66542CCDF8D31D0522E9_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[185] = 
+static const int32_t s_InvokerIndices[186] = 
 {
 	13475,
 	10379,
@@ -464,6 +466,7 @@ static const int32_t s_InvokerIndices[185] =
 	14528,
 	13798,
 	13798,
+	10171,
 	13798,
 	10171,
 	10171,
@@ -579,7 +582,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	185,
+	186,
 	s_methodPointers,
 	2,
 	s_adjustorThunks,

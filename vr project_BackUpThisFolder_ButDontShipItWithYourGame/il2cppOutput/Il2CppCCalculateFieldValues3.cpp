@@ -27198,10 +27198,6 @@ struct PuttingGreenBuilder_tB422872BBC67114A60FFED4DBC8D2CF4E2E40095  : public M
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___greenSize;
 	float ___greenHeight;
 };
-struct RangeLaunchDemo_t8A581AD460DD751245A21BF5750FE48289F26220  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
-{
-	GolfBallPhysics_t1A3BBE93558FE2E5CF8CBD86570C694BBBD93D2E* ___ball;
-};
 struct ReleaseThresholdButtonReader_t354750E78CF51CF57D2A573A2DEECE5387239697  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	XRInputButtonReader_t0727CFE55AD1B8ECEFCD382660D9AC0DA1639515* ___m_ValueInput;
@@ -27424,6 +27420,10 @@ struct TransformSync_tF9249B51AC95936B597FBF4BAF7DBB4B6D30BD35  : public MonoBeh
 	Vector3TweenableVariable_t0DF651B487F89825D0D459293C4A862C62C0EBD5* ___m_PositionTweenable;
 	QuaternionTweenableVariable_t511E026E030C36326A4F6FF19A68C459B5993145* ___m_RotationTweenable;
 };
+struct TrayBallGrabber_tD1D846491D4801712D7172977CDE490AF77CFD88  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___throwOnRelease;
+};
 struct TutorialVideoPlayer_t49EC23FBAE217C573EEFFBC4FBD94BC36E21FF39  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___m_HeaderText;
@@ -27476,10 +27476,12 @@ struct VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB  : public MonoB
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___driver;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___driverFace;
 	bool ___allowClubSwitching;
+	bool ___startWithDriver;
 	float ___contactRadius;
 	float ___minimumSpeed;
 	float ___putterSpeedMultiplier;
 	float ___driverSpeedMultiplier;
+	float ___driverLaunchAngle;
 	float ___maximumSpeed;
 	float ___stoppedSpeed;
 	float ___stoppedTimeRequired;
@@ -37379,10 +37381,10 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11638[3] =
 	static_cast<int32_t>(offsetof(PuttingGreenBuilder_tB422872BBC67114A60FFED4DBC8D2CF4E2E40095, ___greenSize)),static_cast<int32_t>(offsetof(PuttingGreenBuilder_tB422872BBC67114A60FFED4DBC8D2CF4E2E40095, ___greenHeight)),0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11639[1] = 
 {
-	static_cast<int32_t>(offsetof(RangeLaunchDemo_t8A581AD460DD751245A21BF5750FE48289F26220, ___ball)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11640[24] = 
+	static_cast<int32_t>(offsetof(TrayBallGrabber_tD1D846491D4801712D7172977CDE490AF77CFD88, ___throwOnRelease)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11640[26] = 
 {
-	static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___ball)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___putter)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___putterFace)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driver)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driverFace)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___allowClubSwitching)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___contactRadius)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___minimumSpeed)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___putterSpeedMultiplier)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driverSpeedMultiplier)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___maximumSpeed)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___stoppedSpeed)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___stoppedTimeRequired)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___selectedClub)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___switchButtonHeld)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___resetButtonHeld)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___hasPreviousPosition)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___hasHitBall)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___stoppedTimer)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___previousPosition)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___ballStartPosition)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___ballStartRotation)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___Hit)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___CanHit)),};
+	static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___ball)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___putter)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___putterFace)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driver)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driverFace)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___allowClubSwitching)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___startWithDriver)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___contactRadius)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___minimumSpeed)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___putterSpeedMultiplier)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driverSpeedMultiplier)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___driverLaunchAngle)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___maximumSpeed)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___stoppedSpeed)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___stoppedTimeRequired)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___selectedClub)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___switchButtonHeld)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___resetButtonHeld)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___hasPreviousPosition)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___hasHitBall)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___stoppedTimer)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___previousPosition)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___ballStartPosition)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___ballStartRotation)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___Hit)),static_cast<int32_t>(offsetof(VirtualGolfClub_tFC11655BE99788474F022FFE2CFD60E34E6015EB, ___CanHit)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable11641[2] = 
 {
 	static_cast<int32_t>(offsetof(GolfSceneTravel_t15F23FAB842B521C112CAAA5D04952DDF255220A, ___drivingRangeScene)),static_cast<int32_t>(offsetof(GolfSceneTravel_t15F23FAB842B521C112CAAA5D04952DDF255220A, ___puttingScene)),};

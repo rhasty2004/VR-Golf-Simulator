@@ -13394,7 +13394,7 @@ IL_0011:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92426
+// Method Definition Index: 92427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m9D1B9683DE2E96C1C8EF9E3995B9AAA67EFFC7E1_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13437,7 +13437,7 @@ IL_002a:
 		return L_9;
 	}
 }
-// Method Definition Index: 92427
+// Method Definition Index: 92428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m4DC6696F8A7CE32A0D80A592B9DA52BB058ECB6D_gshared (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___0_onSpawn, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13452,7 +13452,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Sp
 		return L_2;
 	}
 }
-// Method Definition Index: 92428
+// Method Definition Index: 92429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanClassPool_1_TrySpawn_m8AB96C3888C76223F5212A4CDE0A0AF2362E6F84_gshared (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___0_onSpawn, Il2CppSharedGenericObject** ___1_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13500,7 +13500,7 @@ IL_003d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92429
+// Method Definition Index: 92430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m24043060B039E0EFAC72D253C2F86C980B35A97D_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13515,7 +13515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Sp
 		return L_2;
 	}
 }
-// Method Definition Index: 92430
+// Method Definition Index: 92431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanClassPool_1_TrySpawn_m506CEF2919901B67856A3CC7C70CE0A09BA59EE5_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, Il2CppSharedGenericObject** ___1_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13556,7 +13556,7 @@ IL_002e:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92431
+// Method Definition Index: 92432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Spawn_m70C843FF52DEAADF20A3451C7CCFC1B8A8FD9F48_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___1_onSpawn, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13572,7 +13572,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LeanClassPool_1_Sp
 		return L_3;
 	}
 }
-// Method Definition Index: 92432
+// Method Definition Index: 92433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LeanClassPool_1_TrySpawn_m2EA4C77055BF2D0B259EFEC8EB95998B8C3FCA2C_gshared (Predicate_1_t586817D6627D147076FFDCC73DA7BEC23132FA88* ___0_match, Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___1_onSpawn, Il2CppSharedGenericObject** ___2_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13618,7 +13618,7 @@ IL_003a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92433
+// Method Definition Index: 92434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanClassPool_1_Despawn_mE501997DDFAE486F7C5F2BB0B268C2DA2846B34A_gshared (Il2CppSharedGenericObject* ___0_instance, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13642,7 +13642,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 92434
+// Method Definition Index: 92435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanClassPool_1_Despawn_mB1555426D3A15728CAEB3C0329B96EE08A6BF1E6_gshared (Il2CppSharedGenericObject* ___0_instance, Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* ___1_onDespawn, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13670,7 +13670,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 92435
+// Method Definition Index: 92436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LeanClassPool_1__cctor_m95D7CEDE5EFEAADA17FEA55DDE7D4D316EA1038C_gshared (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14777,7 +14777,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Lerp_1__ctor_m6920D39DD80D7155EAE0D976D8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 88284
+// Method Definition Index: 88285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeWithContext_1__ctor_mFC0B99EBA9C8F25EE59955B7567E10399AE705F7_gshared (LifecycleScopeWithContext_1_t35373E7691E4D4045644241660D92D3E94032599* __this, String_t* ___0_name, Il2CppSharedGenericObject* ___1_context, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14790,7 +14790,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeWithContext_1__ctor_mFC0B9
 		return;
 	}
 }
-// Method Definition Index: 88285
+// Method Definition Index: 88286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LifecycleScopeWithContext_1_get_Context_m71715E88B71B9A07D4F70E53A5142B8F5383AC27_gshared (LifecycleScopeWithContext_1_t35373E7691E4D4045644241660D92D3E94032599* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

@@ -23,6 +23,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
     [Header("Scene settings")]
     [SerializeField] private bool allowClubSwitching = true;
+    [SerializeField] private bool startWithDriver;
 
     [Header("Contact")]
     [SerializeField, Min(0.001f)]
@@ -36,6 +37,9 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
     [SerializeField, Min(0f)]
     private float driverSpeedMultiplier = 1.2f;
+
+    [SerializeField, Range(0f, 45f)]
+    private float driverLaunchAngle = 16f;
 
     [SerializeField, Min(0f)]
     private float maximumSpeed = 60f;
@@ -84,8 +88,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
         ballStartPosition = ball.transform.position;
         ballStartRotation = ball.transform.rotation;
 
-        // Always begin with the putter.
-        SelectClub(0);
+        SelectClub(startWithDriver ? 1 : 0);
     }
 
     private void Update()
@@ -227,10 +230,27 @@ public sealed class VirtualGolfClub : MonoBehaviour
                         maximumSpeed
                     );
 
-                    Vector3 launchVelocity =
-                        movement.normalized * launchSpeed;
+                    Vector3 launchDirection = movement.normalized;
+                    Vector3 spin = Vector3.zero;
 
-                    ball.Launch(launchVelocity, Vector3.zero);
+                    if (selectedClub == 1)
+                    {
+                        // A driver turns the mostly horizontal controller swing into
+                        // a lofted shot instead of a ground-level push.
+                        Vector3 downRange = Vector3.ProjectOnPlane(movement, Vector3.up).normalized;
+                        if (downRange.sqrMagnitude > 0.0001f)
+                        {
+                            float angle = driverLaunchAngle * Mathf.Deg2Rad;
+                            launchDirection =
+                                downRange * Mathf.Cos(angle) + Vector3.up * Mathf.Sin(angle);
+                            spin = Vector3.Cross(launchDirection, Vector3.up) *
+                                Mathf.Min(launchSpeed * 8f, 350f);
+                        }
+                    }
+
+                    Vector3 launchVelocity = launchDirection * launchSpeed;
+
+                    ball.Launch(launchVelocity, spin);
 
                     hasHitBall = true;
                     stoppedTimer = 0f;
