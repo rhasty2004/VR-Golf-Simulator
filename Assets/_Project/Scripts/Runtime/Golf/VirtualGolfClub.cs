@@ -58,6 +58,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
     private bool hasHitBall;
 
     private float stoppedTimer;
+    private GolfBallPhysics shotBall;
 
     private Vector3 previousPosition;
     private Vector3 ballStartPosition;
@@ -148,7 +149,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
         // Allow another shot after the ball has stopped.
         if (hasHitBall)
         {
-            if (ball.Body.linearVelocity.magnitude <= stoppedSpeed)
+            if (shotBall == null || shotBall.Body.linearVelocity.magnitude <= stoppedSpeed)
             {
                 stoppedTimer += Time.deltaTime;
 
@@ -203,23 +204,9 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
             if (speed >= minimumSpeed && distance > 0.0001f)
             {
-                Vector3 ballPosition = ball.transform.position;
+                GolfBallPhysics hitBall = FindBallAlongSwing(previousPosition, movement);
 
-                // Find the closest point along the clubhead's path.
-                float alongPath = Mathf.Clamp01(
-                    Vector3.Dot(
-                        ballPosition - previousPosition,
-                        movement
-                    ) / movement.sqrMagnitude
-                );
-
-                Vector3 closestPoint =
-                    previousPosition + movement * alongPath;
-
-                float combinedRadius = contactRadius + ball.Radius;
-
-                if ((closestPoint - ballPosition).sqrMagnitude
-                    <= combinedRadius * combinedRadius)
+                if (hitBall != null)
                 {
                     float multiplier = selectedClub == 0
                         ? putterSpeedMultiplier
@@ -250,9 +237,10 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
                     Vector3 launchVelocity = launchDirection * launchSpeed;
 
-                    ball.Launch(launchVelocity, spin);
+                    hitBall.Launch(launchVelocity, spin);
 
                     hasHitBall = true;
+                    shotBall = hitBall;
                     stoppedTimer = 0f;
 
                     Hit?.Invoke();
@@ -280,5 +268,34 @@ public sealed class VirtualGolfClub : MonoBehaviour
         hasHitBall = false;
         hasPreviousPosition = false;
         stoppedTimer = 0f;
+        shotBall = null;
+    }
+
+    private GolfBallPhysics FindBallAlongSwing(Vector3 start, Vector3 movement)
+    {
+        GolfBallPhysics nearestBall = null;
+        float nearestDistanceSquared = float.PositiveInfinity;
+
+        foreach (GolfBallPhysics candidate in
+            FindObjectsByType<GolfBallPhysics>(FindObjectsSortMode.None))
+        {
+            if (!candidate.isActiveAndEnabled)
+                continue;
+
+            Vector3 toBall = candidate.transform.position - start;
+            float alongPath = Mathf.Clamp01(Vector3.Dot(toBall, movement) / movement.sqrMagnitude);
+            Vector3 closestPoint = start + movement * alongPath;
+            float distanceSquared = (closestPoint - candidate.transform.position).sqrMagnitude;
+            float combinedRadius = contactRadius + candidate.Radius;
+
+            if (distanceSquared <= combinedRadius * combinedRadius &&
+                distanceSquared < nearestDistanceSquared)
+            {
+                nearestBall = candidate;
+                nearestDistanceSquared = distanceSquared;
+            }
+        }
+
+        return nearestBall;
     }
 }
