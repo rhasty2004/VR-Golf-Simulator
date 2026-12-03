@@ -529,7 +529,8 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/_Project/Scenes/CarsonMerck.unity"
+              "Assets/_Project/Scenes/CarsonMerck.unity",
+              "Assets/_Project/Scenes/PuttingPractice.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1179,6 +1180,7 @@
           {
             "name": "MeshCollider",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/PuttingPractice.unity"
             ],
             "dependencyType": 0,

@@ -6,9 +6,11 @@ using InputDevice = UnityEngine.XR.InputDevice;
 using CommonUsages = UnityEngine.XR.CommonUsages;
 
 /// <summary>
-/// Controls the virtual golf clubs and detects hits on the ball.
-/// A switches clubs when enabled. B resets the ball.
-/// C and R provide keyboard controls for testing.
+/// Controls the virtual golf clubs and detects hits on golf balls.
+/// Right A: switch clubs, if enabled.
+/// Right B: reset the assigned ball.
+/// Left X/Y: adjust the club mount.
+/// Keyboard C/R: switch clubs or reset for testing.
 /// </summary>
 public sealed class VirtualGolfClub : MonoBehaviour
 {
@@ -21,6 +23,11 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
     [SerializeField] private GameObject driver;
     [SerializeField] private Transform driverFace;
+
+    [Header("Club height adjustment")]
+    [SerializeField] private Transform clubMount;
+    [SerializeField, Min(0f)] private float adjustmentStep = 0.02f;
+    [SerializeField, Min(0f)] private float maxAdjustment = 0.30f;
 
     [Header("Scene settings")]
     [SerializeField] private bool allowClubSwitching = true;
@@ -50,10 +57,17 @@ public sealed class VirtualGolfClub : MonoBehaviour
     private float ballHitCooldown = 0.2f;
 
     private int selectedClub;
+
     private bool switchButtonHeld;
     private bool resetButtonHeld;
+    private bool xHeld;
+    private bool yHeld;
     private bool hasPreviousPosition;
-    private readonly Dictionary<GolfBallPhysics, float> nextHitTimeByBall = new();
+
+    private float heightAdjustment;
+
+    private readonly Dictionary<GolfBallPhysics, float>
+        nextHitTimeByBall = new();
 
     private Vector3 previousPosition;
     private Vector3 ballStartPosition;
@@ -108,7 +122,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
             );
         }
 
-        // A switches clubs once per press, if this scene allows it.
+        // Right A switches clubs once per press, if enabled.
         if (allowClubSwitching &&
             switchPressed &&
             !switchButtonHeld)
@@ -118,7 +132,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
         switchButtonHeld = switchPressed;
 
-        // B returns the ball to its starting position.
+        // Right B resets the assigned ball.
         if (resetPressed && !resetButtonHeld)
         {
             ResetBall();
@@ -126,7 +140,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
         resetButtonHeld = resetPressed;
 
-        // Keyboard controls for testing in Unity.
+        // Keyboard controls for testing in the Editor.
         if (Keyboard.current != null)
         {
             if (allowClubSwitching &&
@@ -141,6 +155,64 @@ public sealed class VirtualGolfClub : MonoBehaviour
             }
         }
 
+        AdjustClubMount();
+    }
+
+    private void AdjustClubMount()
+    {
+        InputDevice leftController =
+            InputDevices.GetDeviceAtXRNode(XRNode.LeftHand);
+
+        bool xPressed = false;
+        bool yPressed = false;
+
+        if (leftController.isValid)
+        {
+            leftController.TryGetFeatureValue(
+                CommonUsages.primaryButton,
+                out xPressed
+            );
+
+            leftController.TryGetFeatureValue(
+                CommonUsages.secondaryButton,
+                out yPressed
+            );
+        }
+
+        if (clubMount != null)
+        {
+            float change = 0f;
+
+            // Left Y raises the mount.
+            if (yPressed && !yHeld)
+                change += adjustmentStep;
+
+            // Left X lowers the mount.
+            if (xPressed && !xHeld)
+                change -= adjustmentStep;
+
+            float newAdjustment = Mathf.Clamp(
+                heightAdjustment + change,
+                -maxAdjustment,
+                maxAdjustment
+            );
+
+            float actualChange =
+                newAdjustment - heightAdjustment;
+
+            Vector3 shaftDirection =
+                clubMount.localRotation * Vector3.down;
+
+            clubMount.localPosition += shaftDirection * actualChange;
+            heightAdjustment = newAdjustment;
+
+            // Don't count an adjustment as a swing.
+            if (actualChange != 0f)
+                hasPreviousPosition = false;
+        }
+
+        xHeld = xPressed;
+        yHeld = yPressed;
     }
 
     private void SwitchClub()
@@ -155,7 +227,7 @@ public sealed class VirtualGolfClub : MonoBehaviour
         putter.SetActive(selectedClub == 0);
         driver.SetActive(selectedClub == 1);
 
-        // Don't mistake switching between face points for a swing.
+        // Don't mistake the change in face position for a swing.
         hasPreviousPosition = false;
 
         Debug.Log(
@@ -181,7 +253,8 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
             if (speed >= minimumSpeed && distance > 0.0001f)
             {
-                GolfBallPhysics hitBall = FindBallAlongSwing(previousPosition, movement);
+                GolfBallPhysics hitBall =
+                    FindBallAlongSwing(previousPosition, movement);
 
                 if (hitBall != null)
                 {
@@ -199,20 +272,30 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
                     if (selectedClub == 1)
                     {
-                        // A driver turns the mostly horizontal controller swing into
-                        // a lofted shot instead of a ground-level push.
-                        Vector3 downRange = Vector3.ProjectOnPlane(movement, Vector3.up).normalized;
+                        // Give driver shots a configurable launch angle.
+                        Vector3 downRange = Vector3.ProjectOnPlane(
+                            movement,
+                            Vector3.up
+                        ).normalized;
+
                         if (downRange.sqrMagnitude > 0.0001f)
                         {
-                            float angle = driverLaunchAngle * Mathf.Deg2Rad;
+                            float angle =
+                                driverLaunchAngle * Mathf.Deg2Rad;
+
                             launchDirection =
-                                downRange * Mathf.Cos(angle) + Vector3.up * Mathf.Sin(angle);
-                            spin = Vector3.Cross(launchDirection, Vector3.up) *
-                                Mathf.Min(launchSpeed * 8f, 350f);
+                                downRange * Mathf.Cos(angle) +
+                                Vector3.up * Mathf.Sin(angle);
+
+                            spin = Vector3.Cross(
+                                launchDirection,
+                                Vector3.up
+                            ) * Mathf.Min(launchSpeed * 8f, 350f);
                         }
                     }
 
-                    Vector3 launchVelocity = launchDirection * launchSpeed;
+                    Vector3 launchVelocity =
+                        launchDirection * launchSpeed;
 
                     hitBall.Launch(launchVelocity, spin);
 
@@ -230,6 +313,11 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
     public void ResetBall()
     {
+        BallIntoCup cup = ball.GetComponent<BallIntoCup>();
+
+        if (cup != null)
+        cup.RestoreBall();
+
         ball.Body.position = ballStartPosition;
         ball.Body.rotation = ballStartRotation;
         ball.Body.linearVelocity = Vector3.zero;
@@ -238,31 +326,46 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
         Rearm();
     }
-
     public void Rearm()
     {
         hasPreviousPosition = false;
         nextHitTimeByBall.Clear();
     }
 
-    private GolfBallPhysics FindBallAlongSwing(Vector3 start, Vector3 movement)
+    private GolfBallPhysics FindBallAlongSwing(
+        Vector3 start,
+        Vector3 movement)
     {
         GolfBallPhysics nearestBall = null;
         float nearestDistanceSquared = float.PositiveInfinity;
 
-        foreach (GolfBallPhysics candidate in FindObjectsByType<GolfBallPhysics>())
+        foreach (GolfBallPhysics candidate
+                 in FindObjectsByType<GolfBallPhysics>())
         {
             if (!candidate.isActiveAndEnabled)
                 continue;
 
-            if (nextHitTimeByBall.TryGetValue(candidate, out float nextHitTime) &&
+            if (nextHitTimeByBall.TryGetValue(
+                    candidate,
+                    out float nextHitTime
+                ) &&
                 Time.time < nextHitTime)
+            {
                 continue;
+            }
 
             Vector3 toBall = candidate.transform.position - start;
-            float alongPath = Mathf.Clamp01(Vector3.Dot(toBall, movement) / movement.sqrMagnitude);
-            Vector3 closestPoint = start + movement * alongPath;
-            float distanceSquared = (closestPoint - candidate.transform.position).sqrMagnitude;
+
+            float alongPath = Mathf.Clamp01(
+                Vector3.Dot(toBall, movement) / movement.sqrMagnitude
+            );
+
+            Vector3 closestPoint =
+                start + movement * alongPath;
+
+            float distanceSquared =
+                (closestPoint - candidate.transform.position).sqrMagnitude;
+
             float combinedRadius = contactRadius + candidate.Radius;
 
             if (distanceSquared <= combinedRadius * combinedRadius &&

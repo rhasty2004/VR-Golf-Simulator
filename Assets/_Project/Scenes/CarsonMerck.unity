@@ -17222,6 +17222,9 @@ MonoBehaviour:
   putterFace: {fileID: 2055682186}
   driver: {fileID: 1749624769}
   driverFace: {fileID: 1466480272}
+  clubMount: {fileID: 1370417912}
+  adjustmentStep: 0.02
+  maxAdjustment: 0.3
   allowClubSwitching: 0
   startWithDriver: 1
   contactRadius: 0.075
