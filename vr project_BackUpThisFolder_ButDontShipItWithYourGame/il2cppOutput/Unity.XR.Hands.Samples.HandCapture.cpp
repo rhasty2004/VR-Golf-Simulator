@@ -2624,7 +2624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92209
+// Method Definition Index: 92222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CaptureSessionManager_get_alsoCaptureBeforeRender_m02C37BAF84753ADE8FE2E2C5B71170CEB31D17C9 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2633,7 +2633,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CaptureSessionManager_get_alsoCaptureBef
 		return L_0;
 	}
 }
-// Method Definition Index: 92210
+// Method Definition Index: 92223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_set_alsoCaptureBeforeRender_m812B0DAF14472289DDD2F9657D823EA65E900A40 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2643,7 +2643,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_set_alsoCaptureBef
 		return;
 	}
 }
-// Method Definition Index: 92211
+// Method Definition Index: 92224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_Awake_mCF2B5BB668BF1275CABE02C78F2CF1DDACB11817 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2667,7 +2667,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_Awake_mCF2B5BB668B
 		return;
 	}
 }
-// Method Definition Index: 92212
+// Method Definition Index: 92225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_OnEnable_m610EAAF27F73D9B5623081FCB274F226A7AD51F7 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2716,7 +2716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_OnEnable_m610EAAF2
 		return;
 	}
 }
-// Method Definition Index: 92213
+// Method Definition Index: 92226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_Start_mCB1B6191F5A506A31ED6CBCD284DEE8AE6C85B5A (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2725,7 +2725,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_Start_mCB1B6191F5A
 		return;
 	}
 }
-// Method Definition Index: 92214
+// Method Definition Index: 92227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_SetupButtonListeners_m09FD93C9024EE7A18EC9BCEAB116033DB79A028B (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2858,7 +2858,7 @@ IL_010d:
 		return;
 	}
 }
-// Method Definition Index: 92215
+// Method Definition Index: 92228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_RemoveButtonListeners_m029060E53FD2809481608B85B455BA39D130E32F (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2991,7 +2991,7 @@ IL_010d:
 		return;
 	}
 }
-// Method Definition Index: 92216
+// Method Definition Index: 92229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_OnDisable_m9EA0A21F54D016DD4313293F99CB4320CEF76A4A (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3065,7 +3065,7 @@ IL_009c:
 		return;
 	}
 }
-// Method Definition Index: 92217
+// Method Definition Index: 92230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_Update_mF4B2A293E30089A70836CA57CC277875B18B44CF (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3076,7 +3076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_Update_mF4B2A293E3
 		return;
 	}
 }
-// Method Definition Index: 92218
+// Method Definition Index: 92231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleStartRecording_m1D7B54259A6A36A4F24207A38A154B8CAC1FD06E (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3088,7 +3088,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleStartRecordi
 		return;
 	}
 }
-// Method Definition Index: 92219
+// Method Definition Index: 92232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleRecordingFrameCaptured_m7455218AF0676D1B5490FC489A0274CA9F199CCA (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, XRHandRecordingFrameCapturedEventArgs_t44786298FC0F78263023A7801CE48CF558102623 ___0_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3114,7 +3114,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleRecordingFra
 		return;
 	}
 }
-// Method Definition Index: 92220
+// Method Definition Index: 92233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleRecordingStatusChanged_m91C624945E495AFB03018067ABA86355CA185069 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, XRHandRecordingStatusChangedEventArgs_t172B8212CE25C66B2BC462443AFE3309FB119BE0 ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3241,7 +3241,7 @@ IL_00cb:
 		return;
 	}
 }
-// Method Definition Index: 92221
+// Method Definition Index: 92234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleRecordingDeleted_mDCA3B2B2F33C0DF2D12DEE9E8D4739290707131A (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, int32_t ___0_recordingSlotDeleted, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3281,7 +3281,7 @@ IL_0022:
 		return;
 	}
 }
-// Method Definition Index: 92222
+// Method Definition Index: 92235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_SetupInputFieldListener_mDD8DBDE39508CEE46F5171C5C19426EFACF11A3B (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3320,7 +3320,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 92223
+// Method Definition Index: 92236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_InitializeUI_mE15005EF62B8C988F0FA51D4D24CCE851D790C63 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3440,7 +3440,7 @@ IL_00ca:
 		return;
 	}
 }
-// Method Definition Index: 92224
+// Method Definition Index: 92237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_InitializePlayModeOnlyUI_m39606A0F14DB12BD17D35F9B93F9D8A0ECE69A19 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3492,7 +3492,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 92225
+// Method Definition Index: 92238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HideAllUIPanels_mB58B0D1292FC51058FAE2C8307231449A3589911 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3515,7 +3515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HideAllUIPanels_mB
 		return;
 	}
 }
-// Method Definition Index: 92226
+// Method Definition Index: 92239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_InitializeRecordingItems_mEA0FBED923FB0F0EBACFC3A8A0158A78290F8822 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3635,7 +3635,7 @@ IL_007e:
 		return;
 	}
 }
-// Method Definition Index: 92227
+// Method Definition Index: 92240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_ParseExistingRecordings_m89B4405CDE688CA2D811F08A8E9A5DBCA3C700E6 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3719,7 +3719,7 @@ IL_0048:
 		return;
 	}
 }
-// Method Definition Index: 92228
+// Method Definition Index: 92241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_ToggleInstructionSteps_mBDB38CB441F216DB3FE7D578843F3282AF1D3695 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3801,7 +3801,7 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 92229
+// Method Definition Index: 92242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_UpdatePrefabVisibility_m7DCA2D94531806D786A2082D5B7369C9DF1AD053 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, int32_t ___0_newState, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3896,7 +3896,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 92230
+// Method Definition Index: 92243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleJourneyStateChanged_m36B892FDEF8C992E8C260EC3CD8302A1B4A18458 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, JourneyStateChangeEventArgs_t1B8C808671DAE1F55DEAE3F1EFD38D283437B2CC ___0_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3920,7 +3920,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 92231
+// Method Definition Index: 92244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_RefreshRecordingCapacityUI_m01998C2F36F3FB9B78052E52F0E27784E7CBED69 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3943,7 +3943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_RefreshRecordingCa
 		return;
 	}
 }
-// Method Definition Index: 92232
+// Method Definition Index: 92245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_DiscardCurrentRecording_m57574A8E9339A8C403ED465DA1811D72DC1BA170 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3955,7 +3955,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_DiscardCurrentReco
 		return;
 	}
 }
-// Method Definition Index: 92233
+// Method Definition Index: 92246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_MakeAnotherRecording_mE9A4670B1D0A55B5BEC90B7631E706818820DAE7 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3967,7 +3967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_MakeAnotherRecordi
 		return;
 	}
 }
-// Method Definition Index: 92234
+// Method Definition Index: 92247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CaptureSessionManager_GetDefaultRecordingAssetName_m92CF8224ECFA2D8677BACBA42B6A765BA0241EC6 (int32_t ___0_recordingIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3987,7 +3987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CaptureSessionManager_GetDefaultRec
 		return L_3;
 	}
 }
-// Method Definition Index: 92235
+// Method Definition Index: 92248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleUserInput_mCA29FD88400D5349C24167FAD8261C26F6346DB9 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, String_t* ___0_fileName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4011,7 +4011,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_HandleUserInput_mC
 		return;
 	}
 }
-// Method Definition Index: 92236
+// Method Definition Index: 92249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_StartUserJourney_m2927CC7E53FAE586DC31E8F46B49F58058FD7DCF (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4042,7 +4042,7 @@ IL_001c:
 		return;
 	}
 }
-// Method Definition Index: 92237
+// Method Definition Index: 92250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CaptureSessionManager_FormatTime_mA7A3FDAC0DC54530EFE93109A596C716DF8837A8 (float ___0_timeInSeconds, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4082,7 +4082,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CaptureSessionManager_FormatTime_mA
 		return L_12;
 	}
 }
-// Method Definition Index: 92238
+// Method Definition Index: 92251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CaptureSessionManager_TryGetSuffix_m028FBE280685D3BEEBD5EEE0B3E13C575E74D9C1 (String_t* ___0_fileName, int32_t* ___1_suffix, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4133,7 +4133,7 @@ IL_002f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92239
+// Method Definition Index: 92252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_SetupNewRecordingSession_m44E8803509CAD47BE62F3FA7736EF61B3A36F9A2 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4207,7 +4207,7 @@ IL_0014:
 		return;
 	}
 }
-// Method Definition Index: 92240
+// Method Definition Index: 92253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_CheckField_m14E0576DE9D50ED046CEDC5023C6927EA8E84921 (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_field, String_t* ___1_fieldName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4242,7 +4242,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 92241
+// Method Definition Index: 92254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager_CheckSerializedFields_mD9EEBF8B602F14FE31181F4D0717D8C3E5096DFC (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4388,7 +4388,7 @@ IL_0223:
 		return;
 	}
 }
-// Method Definition Index: 92242
+// Method Definition Index: 92255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager__ctor_m0BCBA501B2A61691EFE64AF00C0DEFA17F75197B (CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4405,7 +4405,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CaptureSessionManager__ctor_m0BCBA501B2A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92243
+// Method Definition Index: 92256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass38_0__ctor_mE01EC9456E7D946139690BC1EFE4F654444C7A54 (U3CU3Ec__DisplayClass38_0_t75E0F3F1165D66BC15F9A0A81C8E50F55EA68404* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4414,7 +4414,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass38_0__ctor_mE01EC94
 		return;
 	}
 }
-// Method Definition Index: 92244
+// Method Definition Index: 92257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass38_0_U3CSetupButtonListenersU3Eb__0_m74B74879A723E55EAE42BBDC684ACEC37689C2C4 (U3CU3Ec__DisplayClass38_0_t75E0F3F1165D66BC15F9A0A81C8E50F55EA68404* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4436,7 +4436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass38_0_U3CSetupButton
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92245
+// Method Definition Index: 92258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0__ctor_mAEEB78D5BD62E454684DC3D2958952DBA442C692 (U3CU3Ec__DisplayClass39_0_t52C3050BEDFA4F6007A1E4D29342AC1B2F853C35* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4445,7 +4445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0__ctor_mAEEB78D
 		return;
 	}
 }
-// Method Definition Index: 92246
+// Method Definition Index: 92259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0_U3CRemoveButtonListenersU3Eb__0_m3C0576D78D05B11107E11F88982C791B6463F8E9 (U3CU3Ec__DisplayClass39_0_t52C3050BEDFA4F6007A1E4D29342AC1B2F853C35* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4467,7 +4467,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass39_0_U3CRemoveButto
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92247
+// Method Definition Index: 92260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager_SetUserJourneyState_mC84C1F79EC0F1E1141ABC16CBEA3EBBDBC233803 (RecorderUserJourneyManager_tC789402A3A4D93CE70E06385DCA96F57CA50E39A* __this, int32_t ___0_state, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4533,7 +4533,7 @@ IL_0048:
 		return;
 	}
 }
-// Method Definition Index: 92248
+// Method Definition Index: 92261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager_SetUserJourneyState_m96835D3E09B403191BFAEC8AB1C4359857371F42 (RecorderUserJourneyManager_tC789402A3A4D93CE70E06385DCA96F57CA50E39A* __this, int32_t ___0_state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4543,7 +4543,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager_SetUserJourne
 		return;
 	}
 }
-// Method Definition Index: 92249
+// Method Definition Index: 92262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager__ctor_mD2AB5A13647D31D3E4E5026D1F4F98D20DA2B4BD (RecorderUserJourneyManager_tC789402A3A4D93CE70E06385DCA96F57CA50E39A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4552,7 +4552,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager__ctor_mD2AB5A
 		return;
 	}
 }
-// Method Definition Index: 92250
+// Method Definition Index: 92263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager__cctor_mF484A57E7168998570E86C085494BB5B6AB09ECB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4609,7 +4609,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecorderUserJourneyManager__cctor_mF484A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92251
+// Method Definition Index: 92264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JourneyStateChangeEventArgs_get_previousState_mA5CCC02B8BEC1E55354A9FA800FBC0D98E7C24E8 (JourneyStateChangeEventArgs_t1B8C808671DAE1F55DEAE3F1EFD38D283437B2CC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4626,7 +4626,7 @@ IL2CPP_EXTERN_C  int32_t JourneyStateChangeEventArgs_get_previousState_mA5CCC02B
 	_returnValue = JourneyStateChangeEventArgs_get_previousState_mA5CCC02B8BEC1E55354A9FA800FBC0D98E7C24E8_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 92252
+// Method Definition Index: 92265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JourneyStateChangeEventArgs_get_currentState_m7E831134713B5470D109685E550D3BBAF2B9D2BD (JourneyStateChangeEventArgs_t1B8C808671DAE1F55DEAE3F1EFD38D283437B2CC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4643,7 +4643,7 @@ IL2CPP_EXTERN_C  int32_t JourneyStateChangeEventArgs_get_currentState_m7E8311347
 	_returnValue = JourneyStateChangeEventArgs_get_currentState_m7E831134713B5470D109685E550D3BBAF2B9D2BD_inline(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 92253
+// Method Definition Index: 92266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JourneyStateChangeEventArgs__ctor_m68FE47586CCAE057EFAAB373A94D2104FFE625E5 (JourneyStateChangeEventArgs_t1B8C808671DAE1F55DEAE3F1EFD38D283437B2CC* __this, int32_t ___0_previousState, int32_t ___1_currentState, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4669,7 +4669,7 @@ IL2CPP_EXTERN_C  void JourneyStateChangeEventArgs__ctor_m68FE47586CCAE057EFAAB37
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92254
+// Method Definition Index: 92267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_add_recordingStatusChanged_m483EFFA63DE8AB441A37D7A31B2558B902A99C88 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, Action_1_t2DA0411EDF9E3FEFF697DDF6C863566921338C1F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4713,7 +4713,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 92255
+// Method Definition Index: 92268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_remove_recordingStatusChanged_m2538DDB666330045256907AF214F76E11B236FAC (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, Action_1_t2DA0411EDF9E3FEFF697DDF6C863566921338C1F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4757,7 +4757,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 92256
+// Method Definition Index: 92269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_add_recordingFrameCaptured_m7C67839253159B576D00C9A9569773580B5DAC35 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, Action_1_t7B60C630D15CD21B86B3E04BCD8CD9D47183EF4A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4801,7 +4801,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 92257
+// Method Definition Index: 92270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_remove_recordingFrameCaptured_m48F18D91E332661F4DC9BDDDE2B4EA9C701CD7DE (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, Action_1_t7B60C630D15CD21B86B3E04BCD8CD9D47183EF4A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4845,7 +4845,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 92258
+// Method Definition Index: 92271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_add_recordingDeleted_mF5DF81CD7BDD8A477C2D3C146DE8F829965F8B40 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4889,7 +4889,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 92259
+// Method Definition Index: 92272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_remove_recordingDeleted_mC277EC3C941D90F3E778A32C7BA0CBB7F36C73CA (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4933,7 +4933,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 92260
+// Method Definition Index: 92273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RecordingController_get_maxRecordingCount_m45EB1D20CC8EA6A391FDED25D77ADAB9487ED9FC (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4941,7 +4941,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RecordingController_get_maxRecordingC
 		return 5;
 	}
 }
-// Method Definition Index: 92261
+// Method Definition Index: 92274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RecordingController_get_recordingTimeLimitInSeconds_mCA5CF9BD38F70413C64436A6A994F57C5608A9DE (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4949,7 +4949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RecordingController_get_recordingTimeLi
 		return (60.0f);
 	}
 }
-// Method Definition Index: 92262
+// Method Definition Index: 92275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandRecordingBase_tC2A8DC0AD2C958FD506AF262FA632345C32C4E09* RecordingController_GetCurrentRecording_mBFF9EF0BF6D8E0C5FC16E74C56EBB9E936DFCCAC (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4962,7 +4962,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandRecordingBase_tC2A8DC0AD2C958FD506AF262
 		return L_3;
 	}
 }
-// Method Definition Index: 92263
+// Method Definition Index: 92276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RecordingController_get_currentRecordingSlotIdx_m36CED206D47231FD75E6AEE2810C4819656F80CB (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4971,7 +4971,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RecordingController_get_currentRecord
 		return L_0;
 	}
 }
-// Method Definition Index: 92264
+// Method Definition Index: 92277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RecordingController_get_currentRecordingName_m53FB683C277B26C0315007700BF55BC7E9AFD4AC (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4980,7 +4980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* RecordingController_get_currentReco
 		return L_0;
 	}
 }
-// Method Definition Index: 92265
+// Method Definition Index: 92278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_set_currentRecordingName_m932F79A015B200C052408BDE49A5C6DB2C49425F (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4991,7 +4991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_set_currentRecording
 		return;
 	}
 }
-// Method Definition Index: 92266
+// Method Definition Index: 92279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController__ctor_m09D4F61E4F1203C8C25BADE7CFBA68D77C1765CA (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, CaptureSessionManager_t4BCFC0A3FAB06147F48CAD1A5D0BD56F9E038E4E* ___0_captureSessionManager, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5013,7 +5013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController__ctor_m09D4F61E4F120
 		return;
 	}
 }
-// Method Definition Index: 92267
+// Method Definition Index: 92280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_Tick_mC796EFA2C064EC8C42FCE40C874A13DC151EE361 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5108,7 +5108,7 @@ IL_0044:
 		return;
 	}
 }
-// Method Definition Index: 92268
+// Method Definition Index: 92281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_InitializeRecordingSlots_m225C62B4BB5436A5E194A104B3B0134A67376FF1 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5216,7 +5216,7 @@ IL_0076:
 		return;
 	}
 }
-// Method Definition Index: 92269
+// Method Definition Index: 92282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR XRHandRecordingBase_tC2A8DC0AD2C958FD506AF262FA632345C32C4E09* RecordingController_GetRecordingAtSlot_m2F1ACD5C5DF4226A9FF3D80BCE787EFDF591E27F (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t ___0_idx, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5243,7 +5243,7 @@ IL_000b:
 		return L_5;
 	}
 }
-// Method Definition Index: 92270
+// Method Definition Index: 92283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_StartRecording_mB58FB96ABDD3ED4C4C88DFA41C409041FF9BB7F5 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, bool ___0_alsoCaptureBeforeRender, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5318,7 +5318,7 @@ IL_005c:
 		return;
 	}
 }
-// Method Definition Index: 92271
+// Method Definition Index: 92284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_StopRecording_mB9A62F74481ED5274FA513A466DBE1DF9935CB75 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5350,7 +5350,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 92272
+// Method Definition Index: 92285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_SaveRecording_m7BFD7B1999015CA1171EE90A2C532C17E4882D80 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5392,7 +5392,7 @@ IL_0038:
 		return;
 	}
 }
-// Method Definition Index: 92273
+// Method Definition Index: 92286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_DiscardRecording_m07154104A6A0A824F88CE7A71927E97B4DAB4E66 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5426,7 +5426,7 @@ IL_0015:
 		return;
 	}
 }
-// Method Definition Index: 92274
+// Method Definition Index: 92287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_DeleteRecording_mDCE666ADF4DFF55098CD7627BB4C4184C4EC9830 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t ___0_slotIdx, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5457,7 +5457,7 @@ IL_000a:
 		return;
 	}
 }
-// Method Definition Index: 92275
+// Method Definition Index: 92288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RecordingController_IsSlotIndexValid_m098676137B5332F1A2663153C95F8980F1B46A7D (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t ___0_recordingSlot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5518,7 +5518,7 @@ IL_002a:
 		return (bool)G_B5_0;
 	}
 }
-// Method Definition Index: 92276
+// Method Definition Index: 92289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RecordingController_IsSlotOccupied_mB7D0484D4C09C2BA7C982B22B8E29C09A69BAD11 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t ___0_slotIdx, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5545,7 +5545,7 @@ IL_000b:
 		return (bool)L_5;
 	}
 }
-// Method Definition Index: 92277
+// Method Definition Index: 92290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RecordingController_TryFindNextFreeSlot_mEF010C023366617C646C45069A883BEFC46E868C (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t* ___0_nextAvailableSlot, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5597,7 +5597,7 @@ IL_001a:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 92278
+// Method Definition Index: 92291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_OnRecordingStatusChanged_mAB941F4CD092CA3328A2AFEFC93097BCF897A56F (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, XRHandRecordingStatusChangedEventArgs_t172B8212CE25C66B2BC462443AFE3309FB119BE0 ___0_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5625,7 +5625,7 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 92279
+// Method Definition Index: 92292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_OnRecordingFrameCaptured_m2A6D52962C3B0D14EAC271C880958402A2A5DE87 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, XRHandRecordingFrameCapturedEventArgs_t44786298FC0F78263023A7801CE48CF558102623 ___0_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5653,7 +5653,7 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 92280
+// Method Definition Index: 92293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_UpdateCurrentRecordingSlot_m47FDC51B0443AB4855C858278D8DD08CBC796CDC (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t ___0_newSlotIdx, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5759,7 +5759,7 @@ IL_009f:
 		return;
 	}
 }
-// Method Definition Index: 92281
+// Method Definition Index: 92294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RecordingController_TryActivateNextSlotForRecording_m04C2F4891463AD1A6CFA53415490BB1BED8C21F6 (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5783,7 +5783,7 @@ IL_000c:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 92282
+// Method Definition Index: 92295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController_ClearRecordingSlot_mA7EB0EC7827CD3A1322FE01342E5437E62C3210A (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, int32_t ___0_recordingIdx, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5870,7 +5870,7 @@ IL_0059:
 		return;
 	}
 }
-// Method Definition Index: 92283
+// Method Definition Index: 92296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController__cctor_m782CB817D61827FAFDDF617A144E3078D69E7D0F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5904,7 +5904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingController__cctor_m782CB817D618
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 92284
+// Method Definition Index: 92297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* RecordingItemView_get_deleteButton_m8EFB8F660D56E5F6762C985138473E30191DA948 (RecordingItemView_tC3C2CA50058CE0D4B40FE772C54471803B4B6124* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5913,7 +5913,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE
 		return L_0;
 	}
 }
-// Method Definition Index: 92285
+// Method Definition Index: 92298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingItemView_UpdateView_m8C08135D3A74D5828894E6F48D03C5681531074D (RecordingItemView_tC3C2CA50058CE0D4B40FE772C54471803B4B6124* __this, String_t* ___0_recordingName, String_t* ___1_timeInSeconds, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5929,7 +5929,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingItemView_UpdateView_m8C08135D3A
 		return;
 	}
 }
-// Method Definition Index: 92286
+// Method Definition Index: 92299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecordingItemView__ctor_m9F33E3F20EA6FB4EDD7AF6432B5D39773CBFDF12 (RecordingItemView_tC3C2CA50058CE0D4B40FE772C54471803B4B6124* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5950,7 +5950,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ButtonClickedEvent_t8EA72E90B3BD1
 		return L_0;
 	}
 }
-// Method Definition Index: 92284
+// Method Definition Index: 92297
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* RecordingItemView_get_deleteButton_m8EFB8F660D56E5F6762C985138473E30191DA948_inline (RecordingItemView_tC3C2CA50058CE0D4B40FE772C54471803B4B6124* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6037,7 +6037,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* XRHandRecordingBase_get
 		return L_0;
 	}
 }
-// Method Definition Index: 92263
+// Method Definition Index: 92276
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RecordingController_get_currentRecordingSlotIdx_m36CED206D47231FD75E6AEE2810C4819656F80CB_inline (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6078,7 +6078,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 92252
+// Method Definition Index: 92265
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JourneyStateChangeEventArgs_get_currentState_m7E831134713B5470D109685E550D3BBAF2B9D2BD_inline (JourneyStateChangeEventArgs_t1B8C808671DAE1F55DEAE3F1EFD38D283437B2CC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6087,7 +6087,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JourneyStateChangeEventAr
 		return L_0;
 	}
 }
-// Method Definition Index: 92265
+// Method Definition Index: 92278
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RecordingController_set_currentRecordingName_m932F79A015B200C052408BDE49A5C6DB2C49425F_inline (RecordingController_tF78567A6FCBA87129AC0AF4AF2203392EEB64AA6* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6098,7 +6098,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RecordingController_set_curr
 		return;
 	}
 }
-// Method Definition Index: 92251
+// Method Definition Index: 92264
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JourneyStateChangeEventArgs_get_previousState_mA5CCC02B8BEC1E55354A9FA800FBC0D98E7C24E8_inline (JourneyStateChangeEventArgs_t1B8C808671DAE1F55DEAE3F1EFD38D283437B2CC* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6124,7 +6124,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void XRHandRecordingSettings_set_
 		return;
 	}
 }
-// Method Definition Index: 91753
+// Method Definition Index: 91766
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SubsystemWithProvider_get_running_m6BF31FC3BDA38C56C0F60FEA37767A4151B22C44_inline (SubsystemWithProvider_tC72E35EE2D413A4B0635B058154BABF265F31242* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

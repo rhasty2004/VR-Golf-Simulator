@@ -17230,8 +17230,7 @@ MonoBehaviour:
   driverSpeedMultiplier: 8
   driverLaunchAngle: 16
   maximumSpeed: 60
-  stoppedSpeed: 0.08
-  stoppedTimeRequired: 0.5
+  ballHitCooldown: 0.2
   CanHit: 1
 --- !u!1 &434635454
 GameObject:

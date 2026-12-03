@@ -1244,6 +1244,7 @@
           {
             "name": "MeshCollider",
             "scenes": [
+              "Assets/_Project/Scenes/CarsonMerck.unity",
               "Assets/_Project/Scenes/PuttingPractice.unity",
               "Assets/_Project/Scenes/RaymondHasty.unity",
               "Assets/_Project/Scenes/ZachHumphries.unity"

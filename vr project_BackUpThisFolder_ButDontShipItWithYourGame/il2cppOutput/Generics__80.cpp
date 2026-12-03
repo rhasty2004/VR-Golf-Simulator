@@ -19212,7 +19212,7 @@ IL2CPP_EXTERN_C  void GPUInstanceDataBufferReadback_1_Dispose_m14D34F06B04E86E7F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 88536
+// Method Definition Index: 88549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* G_Singleton_1_get_Instance_m0EABA097141B983A76D4A30097A743EBB6340E37_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19424,7 +19424,7 @@ IL_008e:
 		return L_22;
 	}
 }
-// Method Definition Index: 88537
+// Method Definition Index: 88550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void G_Singleton_1_Awake_m6C5789F343513085196F054EF9A22CED2E259F9F_gshared (G_Singleton_1_t043FDB40F82CF2383735CD22518A8BB364D2F038* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19465,7 +19465,7 @@ IL_001e:
 		return;
 	}
 }
-// Method Definition Index: 88538
+// Method Definition Index: 88551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void G_Singleton_1_OnDestroy_m91F53FC6C273336BADB63064923E2C351DE2B938_gshared (G_Singleton_1_t043FDB40F82CF2383735CD22518A8BB364D2F038* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19496,7 +19496,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 88539
+// Method Definition Index: 88552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void G_Singleton_1__ctor_m0F1121A1E901B61204907C16B87D2FE9ED7874CB_gshared (G_Singleton_1_t043FDB40F82CF2383735CD22518A8BB364D2F038* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -19505,7 +19505,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void G_Singleton_1__ctor_m0F1121A1E901B612049
 		return;
 	}
 }
-// Method Definition Index: 88540
+// Method Definition Index: 88553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void G_Singleton_1__cctor_mA3A1DBBAF7C448AA0A2152338679B91DC3F598EF_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;

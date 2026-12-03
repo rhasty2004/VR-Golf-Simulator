@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR;
@@ -44,21 +45,15 @@ public sealed class VirtualGolfClub : MonoBehaviour
     [SerializeField, Min(0f)]
     private float maximumSpeed = 60f;
 
-    [Header("Next shot")]
-    [SerializeField, Min(0f)]
-    private float stoppedSpeed = 0.08f;
-
-    [SerializeField, Min(0f)]
-    private float stoppedTimeRequired = 0.5f;
+    [Header("Multi-ball contact")]
+    [SerializeField, Min(0.01f)]
+    private float ballHitCooldown = 0.2f;
 
     private int selectedClub;
     private bool switchButtonHeld;
     private bool resetButtonHeld;
     private bool hasPreviousPosition;
-    private bool hasHitBall;
-
-    private float stoppedTimer;
-    private GolfBallPhysics shotBall;
+    private readonly Dictionary<GolfBallPhysics, float> nextHitTimeByBall = new();
 
     private Vector3 previousPosition;
     private Vector3 ballStartPosition;
@@ -146,23 +141,6 @@ public sealed class VirtualGolfClub : MonoBehaviour
             }
         }
 
-        // Allow another shot after the ball has stopped.
-        if (hasHitBall)
-        {
-            if (shotBall == null || shotBall.Body.linearVelocity.magnitude <= stoppedSpeed)
-            {
-                stoppedTimer += Time.deltaTime;
-
-                if (stoppedTimer >= stoppedTimeRequired)
-                {
-                    Rearm();
-                }
-            }
-            else
-            {
-                stoppedTimer = 0f;
-            }
-        }
     }
 
     private void SwitchClub()
@@ -193,7 +171,6 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
         if (hasPreviousPosition &&
             CanHit &&
-            !hasHitBall &&
             Time.deltaTime > 0f)
         {
             Vector3 movement =
@@ -239,9 +216,8 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
                     hitBall.Launch(launchVelocity, spin);
 
-                    hasHitBall = true;
-                    shotBall = hitBall;
-                    stoppedTimer = 0f;
+                    nextHitTimeByBall[hitBall] =
+                        Time.time + ballHitCooldown;
 
                     Hit?.Invoke();
                 }
@@ -265,10 +241,8 @@ public sealed class VirtualGolfClub : MonoBehaviour
 
     public void Rearm()
     {
-        hasHitBall = false;
         hasPreviousPosition = false;
-        stoppedTimer = 0f;
-        shotBall = null;
+        nextHitTimeByBall.Clear();
     }
 
     private GolfBallPhysics FindBallAlongSwing(Vector3 start, Vector3 movement)
@@ -276,10 +250,13 @@ public sealed class VirtualGolfClub : MonoBehaviour
         GolfBallPhysics nearestBall = null;
         float nearestDistanceSquared = float.PositiveInfinity;
 
-        foreach (GolfBallPhysics candidate in
-            FindObjectsByType<GolfBallPhysics>(FindObjectsSortMode.None))
+        foreach (GolfBallPhysics candidate in FindObjectsByType<GolfBallPhysics>())
         {
             if (!candidate.isActiveAndEnabled)
+                continue;
+
+            if (nextHitTimeByBall.TryGetValue(candidate, out float nextHitTime) &&
+                Time.time < nextHitTime)
                 continue;
 
             Vector3 toBall = candidate.transform.position - start;
